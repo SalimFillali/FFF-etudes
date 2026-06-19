@@ -1,0 +1,126 @@
+{
+  "name": "Equipe de France - Champions du Monde 2018",
+  "dataColors": [
+    "#002654",
+    "#D4AF37",
+    "#ED2939",
+    "#16448A",
+    "#6B7280",
+    "#7A1320",
+    "#0A3568",
+    "#15532E"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#002654",
+  "tableAccent": "#D4AF37",
+  "good": "#15532E",
+  "neutral": "#6B7280",
+  "bad": "#ED2939",
+  "maximum": "#002654",
+  "center": "#D4AF37",
+  "minimum": "#F7F5EE",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#002654",
+      "fontSize": 14
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#3A4156",
+      "fontSize": 10
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#D4AF37",
+      "fontSize": 28
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#D4AF37" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#002654" } },
+            "background": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 12,
+            "bold": true
+          }
+        ],
+        "outspacePane": [
+          {
+            "backgroundColor": { "solid": { "color": "#F7F5EE" } }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#002654" } },
+            "fontSize": 28,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#6B7280" } },
+            "fontSize": 11
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#F7F5EE" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "multiRowCard": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#F7F5EE" } }, "transparency": 0 }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }
+        ],
+        "items": [
+          { "fontColor": { "solid": { "color": "#002654" } } }
+        ],
+        "header": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "background": { "solid": { "color": "#002654" } }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }
+        ]
+      }
+    }
+  }
+}

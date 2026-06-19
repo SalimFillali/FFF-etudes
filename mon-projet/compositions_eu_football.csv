@@ -1,0 +1,619 @@
+match_id,date,score_line,competition,selectionneur,capitaine,titulaires,remplacants_entres,age_moyen_compo,caps_moyen_compo
+3,2005-09-07,Rep. of Ireland 0-1 France,"2006 FIFA World Cup Qualification , Group 4",,,,,,
+10,2004-10-09,France 0-0 Rep. of Ireland,"2006 FIFA World Cup Qualification , Group 4",,,,,,
+489,2013-09-10,Belarus 2-4 France,"2014 FIFA World Cup Qualification , Group I",,,,,,
+540,2013-10-15,France 3-0 Finland,"2014 FIFA World Cup Qualification , Group I",Didier Deschamps,Hugo Lloris,Hugo Lloris | Mathieu Debuchy | Patrice Évra | Franck Ribéry | Mathieu Valbuena | Samir Nasri | Loïc Rémy | Blaise Matuidi | Yohan Cabaye | Paul Pogba | Laurent Koscielny | Éric Abidal | Olivier Giroud | Karim Benzema,,27.4,35.6
+551,2013-06-05,Uruguay 1-0 France,International Friendly,,,,,,
+562,2013-10-11,France 6-0 Australia,International Friendly,,,,,,
+585,2014-03-05,France 2-0 Netherlands,International Friendly,,,,,,
+587,2013-11-15,Ukraine 2-0 France,"2014 FIFA World Cup Qualification , Play-off",,,,,,
+591,2013-11-19,France 3-0 Ukraine,"2014 FIFA World Cup Qualification , Play-off",,,,,,
+654,2010-10-12,France 2-0 Luxembourg,"UEFA Euro 2012 Qualifying , Group D",,,,,,
+684,2014-06-15,Honduras 0-3 France,"2014 FIFA World Cup Final Tournament , Group E",Didier Deschamps,Hugo Lloris,Hugo Lloris | Mathieu Debuchy | Patrice Évra | Blaise Matuidi | Mamadou Sakho | Raphaël Varane | Mathieu Valbuena | Olivier Giroud | Yohan Cabaye | Rio Mavuba | Paul Pogba | Moussa Sissoko | Karim Benzema | Antoine Griezmann,,26.3,28.7
+695,2014-06-20,France 5-2 Switzerland,"2014 FIFA World Cup Final Tournament , Group E",,,,,,
+795,2014-06-25,Ecuador 0-0 France,"2014 FIFA World Cup Final Tournament , Group E",,,,,,
+852,2006-07-05,France 1-0 Portugal,"2006 FIFA World Cup Final Tournament , Semifinal",Raymond Domenech,Zinédine Zidane,Fabien Barthez | Willy Sagnol | Lilian Thuram | William Gallas | Éric Abidal | Claude Makélélé | Patrick Vieira | Franck Ribéry | Sidney Govou | Zinédine Zidane | Florent Malouda | Sylvain Wiltord | Thierry Henry | Louis Saha,,29.4,56.4
+933,2006-03-01,France 1-2 Slovakia,International Friendly,,,,,,
+946,2007-08-22,Slovakia 0-1 France,International Friendly,,,,,,
+1069,2008-08-20,Sweden 2-3 France,Jubileumslandskamp 1958-2008,,,,,,
+1122,2005-02-09,France 1-1 Sweden,International Friendly,,,,,,
+1206,2006-11-15,France 1-0 Greece,International Friendly,,,,,,
+1241,2015-03-26,France 1-3 Brazil,International Friendly,,,,,,
+1265,2016-10-07,France 4-1 Bulgaria,"2018 FIFA World Cup Qualification , Group A",,,,,,
+1294,2016-10-10,Netherlands 0-1 France,"2018 FIFA World Cup Qualification , Group A",,,,,,
+1342,2016-06-10,France 2-1 Romania,"2016 UEFA European Championship , Group A",,,,,,
+1355,2016-06-15,France 2-0 Albania,"2016 UEFA European Championship , Group A",,,,,,
+1408,2014-06-01,France 1-1 Paraguay,International Friendly,Didier Deschamps,Hugo Lloris,Hugo Lloris | Bacary Sagna | Patrice Évra | Mamadou Sakho | Eliaquim Mangala | Laurent Koscielny | Blaise Matuidi | Clément Grenier | Yohan Cabaye | Rio Mavuba | Paul Pogba | Loïc Rémy | Antoine Griezmann | Olivier Giroud | Mathieu Valbuena | Moussa Sissoko,,26.6,23.3
+1420,2014-05-27,France 4-0 Norway,International Friendly,Didier Deschamps,Mamadou Sakho,Stéphane Ruffier | Mathieu Debuchy | Patrice Évra | Moussa Sissoko | Mamadou Sakho | Laurent Koscielny | Blaise Matuidi | Rio Mavuba | Mathieu Valbuena | Clément Grenier | Yohan Cabaye | Rémy Cabella | Paul Pogba | Lucas Digne | Olivier Giroud | Antoine Griezmann | Loïc Rémy,,26.1,16.8
+1421,2014-06-08,France 8-0 Jamaica,International Friendly,,,,,,
+1611,2014-09-04,France 1-0 Spain,International Friendly,,,,,,
+1615,2014-09-07,Serbia 1-1 France,International Friendly,,,,,,
+1616,2014-10-11,France 2-1 Portugal,International Friendly,Didier Deschamps,Blaise Matuidi,Steve Mandanda | Bacary Sagna | Patrice Évra | Eliaquim Mangala | Raphaël Varane | Blaise Matuidi | Mathieu Valbuena | Dimitri Payet | Yohan Cabaye | Moussa Sissoko | Paul Pogba | Karim Benzema | André-Pierre Gignac | Antoine Griezmann | Morgan Schneiderlin,,26.4,27.4
+1617,2014-10-14,Armenia 0-3 France,International Friendly,,,,,,
+1619,2014-11-14,France 1-1 Albania,International Friendly,,,,,,
+1625,2014-06-30,Nigeria 0-2 France,"2014 FIFA World Cup Final Tournament , Round of 16",,,,,,
+1630,2014-07-04,France 0-1 Germany,"2014 FIFA World Cup Final Tournament , Quarterfinal",,,,,,
+1707,2015-03-29,France 2-0 Denmark,International Friendly,,,,,,
+1708,2015-06-13,Albania 1-0 France,International Friendly,Gianni De Biasi,Lorik Cana,Etrit Berisha | Lorik Cana | Andi Lila | Ledian Memushaj | Elseid Hysaj | Arlind Ajeti | Naser Aliji | Odise Roshi | Armando Sadiku | Ermir Lenjani | Valdet Rama | Ergys Kaçe | Bekim Balaj | Migjen Basha | Sabien Lilaj | Sokol Cikalleshi | Arbnor Fejzullahu,,24.8,17.6
+1719,2014-11-18,France 1-0 Sweden,International Friendly,,,,,,
+1736,2015-06-07,France 3-4 Belgium,International Friendly,Didier Deschamps,Hugo Lloris,Hugo Lloris | Bacary Sagna | Benoît Trémoulinas | Laurent Koscielny | Raphaël Varane | Blaise Matuidi | Mathieu Valbuena | Nabil Fekir | Moussa Sissoko | Olivier Giroud | Paul-Georges Ntep | Antoine Griezmann | Alexandre Lacazette | Yohan Cabaye | Dimitri Payet,,26.6,26.1
+1841,2015-09-04,Portugal 0-1 France,International Friendly,,,,,,
+1842,2015-09-07,France 2-1 Serbia,International Friendly,,,,,,
+1843,2015-10-08,France 4-0 Armenia,International Friendly,,,,,,
+1844,2015-10-11,Denmark 1-2 France,International Friendly,Morten Olsen,Daniel Agger,Kasper Schmeichel | Daniel Agger | Jannik Vestergaard | Simon Kjær | Erik Sviatchenko | Lars Jacobsen | Riza Durmisi | Michael Krohn-Dehli | Nicolai Jørgensen | Jakob Poulsen | Pierre Emile Højbjerg | William Kvist | Christian Eriksen | Yussuf Poulsen | Nicklas Bendtner | Martin Braithwaite | Pione Sisto,,25.9,32.6
+1866,2015-11-17,England 2-0 France,International Friendly,,,,,,
+1868,2016-03-25,Netherlands 2-3 France,International Friendly,Danny Blind,Wesley Sneijder,Jasper Cillessen | Jeffrey Bruma | Joël Veltman | Jetro Willems | Patrick van Aanholt | Virgil van Dijk | Ibrahim Afellay | Wesley Sneijder | Riechedly Bazoer | Jordy Clasie | Memphis Depay | Davy Klaassen | Georginio Wijnaldum | Quincy Promes | Luuk de Jong | Vincent Janssen | Daley Blind,,24.3,21.8
+1870,2015-11-13,France 2-0 Germany,International Friendly,,,,,,
+1875,2016-03-29,France 4-2 Russia,International Friendly,,,,,,
+1898,2016-09-06,Belarus 0-0 France,"2018 FIFA World Cup Qualification , Group A",,,,,,
+1907,2016-06-19,Switzerland 0-0 France,"2016 UEFA European Championship , Group A",,,,,,
+1945,2016-05-30,France 3-2 Cameroon,International Friendly,,,,,,
+1988,2016-06-04,France 3-0 Scotland,International Friendly,Didier Deschamps,Hugo Lloris,Hugo Lloris | Bacary Sagna | Patrice Évra | Lucas Digne | Adil Rami | N'Golo Kanté | Moussa Sissoko | Blaise Matuidi | Yohan Cabaye | Paul Pogba | Laurent Koscielny | Dimitri Payet | Anthony Martial | Kingsley Coman | Antoine Griezmann | Olivier Giroud | André-Pierre Gignac,,27.3,33.8
+2036,2016-09-01,Italy 1-3 France,International Friendly,Giampiero Ventura,Gianluigi Buffon,Gianluigi Buffon | Gianluigi Donnarumma | Giorgio Chiellini | Davide Astori | Andrea Barzagli | Riccardo Montolivo | Mattia De Sciglio | Alessandro Florenzi | Daniele De Rossi | Daniele Rugani | Marco Parolo | Antonio Candreva | Giacomo Bonaventura | Marco Verratti | Graziano Pellè | Eder | Andrea Belotti,,28.1,39.2
+2050,2016-07-10,Portugal 1-0 France after extra time,"2016 UEFA European Championship , Final",,,,,,
+2052,2016-06-26,France 2-1 Rep. of Ireland,"2016 UEFA European Championship , Round of 16",Didier Deschamps,Hugo Lloris,Hugo Lloris | Bacary Sagna | Patrice Évra | Adil Rami | Laurent Koscielny | Blaise Matuidi | Dimitri Payet | Paul Pogba | N'Golo Kanté | Kingsley Coman | Moussa Sissoko | Olivier Giroud | André-Pierre Gignac | Antoine Griezmann,,28.1,39.9
+2057,2016-07-03,France 5-2 Iceland,"2016 UEFA European Championship , Quarterfinal",,,,,,
+2068,2016-07-07,Germany 0-2 France,"2016 UEFA European Championship , Semifinal",Joachim Löw,Bastian Schweinsteiger,Manuel Neuer | Jérôme Boateng | Shkodran Mustafi | Benedikt Höwedes | Jonas Hector | Bastian Schweinsteiger | Leroy Sané | Mesut Özil | Toni Kroos | Emre Can | Mario Götze | Julian Draxler | Joshua Kimmich | Thomas Müller,,25.3,46.5
+2090,2016-11-11,France 2-1 Sweden,"2018 FIFA World Cup Qualification , Group A",,,,,,
+2112,2016-11-15,France 0-0 Ivory Coast,International Friendly,Didier Deschamps,Raphaël Varane,Benoît Costil | Lucas Digne | Adil Rami | Raphaël Varane | Laurent Koscielny | Djibril Sidibé | Sebastien Corchia | Adrien Rabiot | Thomas Lemar | N'Golo Kanté | Paul Pogba | Moussa Sissoko | Dimitri Payet | Ousmane Dembélé | Nabil Fekir | Kévin Gameiro | Olivier Giroud,,25.5,20.9
+2115,2017-03-25,Luxembourg 1-3 France,"2018 FIFA World Cup Qualification , Group A",,,,,,
+2167,2017-06-13,France 3-2 England,International Friendly,,,,,,
+2198,2017-03-28,France 0-2 Spain,International Friendly,,,,,,
+2233,2017-06-02,France 5-0 Paraguay,International Friendly,,,,,,
+2257,2017-08-31,France 4-0 Netherlands,"2018 FIFA World Cup Qualification , Group A",,,,,,
+2261,2017-09-03,France 0-0 Luxembourg,"2018 FIFA World Cup Qualification , Group A",,,,,,
+2264,2017-10-07,Bulgaria 0-1 France,"2018 FIFA World Cup Qualification , Group A",Petar Hubchev,Petar Zanev,Plamen Iliev | Stanislav Manolev | Ivaylo Dimitrov | Nikolay Bodurov | Petar Zanev | Vasil Bozhikov | Strahil Popov | Georgi Kostadinov | Simeon Slavchev | Todor Nedelev | Spas Delev | Andrey Galabinov | Bozhidar Kraev,,27.2,16.3
+2265,2017-10-10,France 2-1 Belarus,"2018 FIFA World Cup Qualification , Group A",,,,,,
+2300,2004-06-06,France 1-0 Ukraine,International Friendly,Jacques Santini,Zinédine Zidane,Fabien Barthez | William Gallas | Willy Sagnol | Lilian Thuram | Mikaël Silvestre | Bixente Lizarazu | Claude Makélélé | Benoît Pedretti | Patrick Vieira | Robert Pirès | Sylvain Wiltord | Zinédine Zidane | Louis Saha | Steve Marlet | Thierry Henry,,28.7,49.9
+2323,2007-06-02,France 2-0 Ukraine,"UEFA Euro 2008 Qualifying , Group B",,,,,,
+2329,2007-11-21,Ukraine 2-2 France,"UEFA Euro 2008 Qualifying , Group B",,,,,,
+2365,2010-09-03,France 0-1 Belarus,"UEFA Euro 2012 Qualifying , Group D",,,,,,
+2522,2010-08-11,Norway 2-1 France,International Friendly,,,,,,
+2649,2009-09-05,France 1-1 Romania,"2010 FIFA World Cup Qualification , Group 7",,,,,,
+2655,2008-10-11,Romania 2-2 France,"2010 FIFA World Cup Qualification , Group 7",,,,,,
+2660,2008-06-09,Romania 0-0 France,"2008 UEFA European Championship , Group C",Victor Piţurcă,Cristian Chivu,Bogdan Lobonţ | Cosmin Contra | Gabriel Tamaş | Dorin Goian | Răzvan Raţ | Răzvan Cociş | Paul Codrea | Mirel Rădoi | Nicolae Dică | Cristian Chivu | Bănel Nicoliţă | Daniel Niculae | Adrian Mutu | Marius Niculae,,27.0,39.6
+2666,2010-10-09,France 2-0 Romania,"UEFA Euro 2012 Qualifying , Group D",,,,,,
+2769,2006-06-27,France 3-1 Spain,"2006 FIFA World Cup Final Tournament , Round of 16",,,,,,
+2784,2008-02-06,Spain 1-0 France,International Friendly,Luis Aragonés,Iker Casillas,Iker Casillas | Sergio Ramos | Ángel López | Juanito Gutiérrez | Raúl Albiol | Carlos Marchena | Pablo Ibáñez | Joan Capdevila | Xavi Hernández | David Albelda | Xabi Alonso | Cesc Fàbregas | Andrés Iniesta | Albert Riera | David Villa | Fernando Torres | Dani Güiza,,25.8,28.5
+2805,2010-03-03,France 0-2 Spain,International Friendly,,,,,,
+2824,2010-09-07,Bosnia & Herzegovina 0-2 France,"UEFA Euro 2012 Qualifying , Group D",Safet Sušić,Emir Spahić,Kenan Hasagić | Emir Spahić | Elvir Rahimić | Ermin Zec | Miralem Pjanić | Zvjezdan Misimović | Edin Džeko | Safet Nadarević | Vedad Ibišević | Sanel Jahić | Senad Lulić | Senijad Ibričić | Mensur Mujdža,,26.6,24.2
+2832,2004-08-18,France 1-1 Bosnia & Herzegovina,International Friendly,Raymond Domenech,Fabien Barthez,Fabien Barthez | William Gallas | Sébastien Squillaci | Gaël Givet | Éric Abidal | Bernard Mendy | Rio Mavuba | Sidney Govou | Benoît Pedretti | Patrice Évra | Robert Pirès | Péguy Luyindula | Thierry Henry | Djibril Cissé | Jérôme Rothen,,24.9,19.5
+2980,2005-05-31,France 2-1 Hungary,International Friendly,Raymond Domenech,Sylvain Wiltord,Grégory Coupet | Anthony Réveillère | William Gallas | Sébastien Squillaci | Jean-Alain Boumsong | Éric Abidal | Vikash Dhorasoo | Rio Mavuba | Benoît Pedretti | Jérôme Rothen | Sylvain Wiltord | Sidney Govou | Florent Malouda | Djibril Cissé | Ludovic Giuly,,26.1,15.4
+3024,2004-11-17,France 0-0 Poland,International Friendly,Raymond Domenech,Patrick Vieira,Mickaël Landreau | Willy Sagnol | Sébastien Squillaci | Gaël Givet | Jean-Alain Boumsong | William Gallas | Benoît Pedretti | Patrick Vieira | Florent Malouda | Patrice Évra | Ludovic Giuly | Sidney Govou | Thierry Henry | Louis Saha | Camel Meriem,,25.3,18.7
+3076,2009-11-14,Rep. of Ireland 0-1 France,"2010 FIFA World Cup Qualification , Play-off",Giovanni Trapattoni,Robbie Keane,Shay Given | Sean St Ledger | John O'Shea | Richard Dunne | Kevin Kilbane | Keith Andrews | Glenn Whelan | Damien Duff | Aiden McGeady | Liam Lawrence | Stephen Hunt | Kevin Doyle | Leon Best | Robbie Keane,,27.6,44.5
+3077,2009-11-18,France 1-1 Rep. of Ireland after extra time,"2010 FIFA World Cup Qualification , Play-off",,,,,,
+3130,2008-06-13,France 1-4 Netherlands,"2008 UEFA European Championship , Group C",,,,,,
+3161,2009-04-01,France 1-0 Lithuania,"2010 FIFA World Cup Qualification , Group 7",,,,,,
+3162,2009-03-28,Lithuania 0-1 France,"2010 FIFA World Cup Qualification , Group 7",,,,,,
+3168,2007-10-17,France 2-0 Lithuania,"UEFA Euro 2008 Qualifying , Group B",Raymond Domenech,Lilian Thuram,Mickaël Landreau | Éric Abidal | William Gallas | Lilian Thuram | Lassana Diarra | Hatem Ben Arfa | Jérémy Toulalan | Claude Makélélé | Florent Malouda | Franck Ribéry | Karim Benzema | Thierry Henry,,26.8,39.1
+3173,2007-03-24,Lithuania 0-1 France,"UEFA Euro 2008 Qualifying , Group B",,,,,,
+3188,2004-05-28,France 4-0 Andorra,International Friendly,Jacques Santini,Marcel Desailly,Grégory Coupet | Willy Sagnol | William Gallas | Marcel Desailly | Lilian Thuram | Mikaël Silvestre | Patrick Vieira | Bixente Lizarazu | Benoît Pedretti | Sylvain Wiltord | Louis Saha | David Trezeguet | Steve Marlet | Jean-Alain Boumsong | Robert Pirès,,28.4,44.8
+3193,2005-09-03,France 3-0 Faroe Islands,"2006 FIFA World Cup Qualification , Group 4",,,,,,
+3194,2005-08-17,France 3-0 Ivory Coast,International Friendly,,,,,,
+3195,2005-03-30,Israel 1-1 France,"2006 FIFA World Cup Qualification , Group 4",,,,,,
+3196,2004-09-08,Faroe Islands 0-2 France,"2006 FIFA World Cup Qualification , Group 4",Henrik Larsen,Óli Johannesen,Jákup Mikkelsen | Súni Olsen | Pól Thorsteinsson | Jón Rói Jacobsen | Óli Johannesen | Rógvi Jacobsen | Andrew Fløtum | Julian Johnsson | Claus Bech Jørgensen | Atli Danielsen | Fróði Benjaminsen | Jákup á Borg | Jónhard Frederiksberg | John Petersen,,26.7,28.6
+3197,2004-09-04,France 0-0 Israel,"2006 FIFA World Cup Qualification , Group 4",,,,,,
+3198,2004-05-20,France 0-0 Brazil,Fédération Internationale de Football Association 100th Anniversary Match,,,,,,
+3199,2003-10-11,France 3-0 Israel,"UEFA Euro 2004 Qualifying , Group 1",,,,,,
+3200,2005-10-12,France 4-0 Cyprus,"2006 FIFA World Cup Qualification , Group 4",Raymond Domenech,Zinédine Zidane,Grégory Coupet | Willy Sagnol | Lilian Thuram | Jean-Alain Boumsong | William Gallas | Patrick Vieira | Alou Diarra | Vikash Dhorasoo | Zinédine Zidane | Sylvain Wiltord | Ludovic Giuly | Sidney Govou | Franck Jurietti | Djibril Cissé,,28.9,38.8
+3201,2005-11-09,France 3-2 Costa Rica,International Friendly,,,,,,
+3202,2005-11-12,France 0-0 Germany,International Friendly,,,,,,
+3203,2006-05-27,France 1-0 Mexico,International Friendly,,,,,,
+3204,2006-05-31,France 2-0 Denmark,International Friendly,Raymond Domenech,Zinédine Zidane,Fabien Barthez | Éric Abidal | Mikaël Silvestre | William Gallas | Lilian Thuram | Willy Sagnol | Pascal Chimbonda | Claude Makélélé | Patrick Vieira | Florent Malouda | Zinédine Zidane | Franck Ribéry | Thierry Henry | Djibril Cissé | Louis Saha | Sylvain Wiltord,,28.8,47.0
+3205,2006-06-07,France 3-1 China,International Friendly,,,,,,
+3206,2006-06-18,South Korea 1-1 France,"2006 FIFA World Cup Final Tournament , Group G",,,,,,
+3207,2006-06-23,Togo 0-2 France,"2006 FIFA World Cup Final Tournament , Group G",,,,,,
+3208,2006-07-01,Brazil 0-1 France,"2006 FIFA World Cup Final Tournament , Quarterfinal",Raymond Domenech,Zinédine Zidane,Fabien Barthez | Willy Sagnol | Lilian Thuram | William Gallas | Éric Abidal | Claude Makélélé | Patrick Vieira | Franck Ribéry | Sidney Govou | Zinédine Zidane | Florent Malouda | Sylvain Wiltord | Thierry Henry | Louis Saha,,29.4,55.4
+3209,2006-07-09,"France 1-1 Italy after extra time, 3:5 on penalty kicks","2006 FIFA World Cup Final Tournament , Final",,,,,,
+3210,2006-09-06,France 3-1 Italy,"UEFA Euro 2008 Qualifying , Group B",,,,,,
+3211,2006-10-07,Scotland 1-0 France,"UEFA Euro 2008 Qualifying , Group B",,,,,,
+3212,2006-10-11,France 5-0 Faroe Islands,"UEFA Euro 2008 Qualifying , Group B",Raymond Domenech,Patrick Vieira,Mickaël Landreau | Willy Sagnol | François Clerc | Lilian Thuram | William Gallas | Julien Escudé | Jérémy Toulalan | Patrick Vieira | Franck Ribéry | Florent Malouda | Thierry Henry | Nicolas Anelka | Louis Saha | David Trezeguet,,27.4,41.3
+3213,2007-02-07,France 0-1 Argentina,International Friendly,,,,,,
+3214,2007-09-08,Italy 0-0 France,"UEFA Euro 2008 Qualifying , Group B",,,,,,
+3215,2007-09-12,France 0-1 Scotland,"UEFA Euro 2008 Qualifying , Group B",,,,,,
+3216,2007-10-13,Faroe Islands 0-6 France,"UEFA Euro 2008 Qualifying , Group B",Jógvan Martin Olsen,Jákup Mikkelsen,Jákup Mikkelsen | Jón Rói Jacobsen | Rógvi Jacobsen | Fróði Benjaminsen | Mikkjal Thomassen | Rókur Jespersen | Símun Samuelsen | Andrew Fløtum | Christian Høgni Jacobsen | Christian Holst | Einar Hansen | Hjalgrím Elttør | Bergur Midjord | Súni Olsen,,26.0,22.2
+3217,2007-11-16,France 2-2 Morocco,International Friendly,,,,,,
+3218,2008-03-26,France 1-0 England,International Friendly,,,,,,
+3219,2008-05-27,France 2-0 Ecuador,International Friendly,,,,,,
+3220,2008-05-31,France 0-0 Paraguay,International Friendly,Raymond Domenech,Thierry Henry,Grégory Coupet | François Clerc | Sébastien Squillaci | Jean-Alain Boumsong | Patrice Évra | Jérémy Toulalan | Samir Nasri | Claude Makélélé | Lassana Diarra | Franck Ribéry | Sidney Govou | Florent Malouda | Karim Benzema | Nicolas Anelka | Thierry Henry | Bafétimbi Gomis,,26.6,27.7
+3221,2008-06-03,France 1-0 Colombia,International Friendly,,,,,,
+3222,2008-06-17,France 0-2 Italy,"2008 UEFA European Championship , Group C",,,,,,
+3223,2008-09-06,Austria 3-1 France,"2010 FIFA World Cup Qualification , Group 7",,,,,,
+3224,2008-09-10,France 2-1 Serbia,"2010 FIFA World Cup Qualification , Group 7",Raymond Domenech,Thierry Henry,Steve Mandanda | Bacary Sagna | William Gallas | Éric Abidal | Gaël Clichy | Jérémy Toulalan | Lassana Diarra | Sidney Govou | Alou Diarra | Yoann Gourcuff | Mathieu Flamini | Karim Benzema | Nicolas Anelka | Thierry Henry,,25.7,27.4
+3225,2008-10-14,France 3-1 Tunisia,International Friendly,,,,,,
+3226,2008-11-19,France 0-0 Uruguay,International Friendly,,,,,,
+3227,2009-02-11,France 0-2 Argentina,International Friendly,,,,,,
+3228,2009-06-02,France 0-1 Nigeria,International Friendly,Raymond Domenech,Patrick Vieira,Steve Mandanda | Patrice Évra | Julien Escudé | Sébastien Squillaci | Rod Fanni | Alou Diarra | Jérémy Toulalan | Patrick Vieira | Loïc Rémy | Franck Ribéry | Sidney Govou | Nicolas Anelka | Yoann Gourcuff | Karim Benzema | André-Pierre Gignac,,26.2,25.1
+3229,2009-06-05,France 1-0 Turkey,International Friendly,,,,,,
+3230,2009-08-12,Faroe Islands 0-1 France,"2010 FIFA World Cup Qualification , Group 7",,,,,,
+3231,2009-09-09,Serbia 1-1 France,"2010 FIFA World Cup Qualification , Group 7",,,,,,
+3232,2009-10-10,France 5-0 Faroe Islands,"2010 FIFA World Cup Qualification , Group 7",Raymond Domenech,Thierry Henry,Steve Mandanda | Patrice Évra | Éric Abidal | William Gallas | Bacary Sagna | Lassana Diarra | Jérémy Toulalan | Moussa Sissoko | Sidney Govou | Florent Malouda | Thierry Henry | Nicolas Anelka | André-Pierre Gignac | Karim Benzema,,26.8,37.1
+3233,2009-10-14,France 3-1 Austria,"2010 FIFA World Cup Qualification , Group 7",,,,,,
+3234,2010-05-26,France 2-1 Costa Rica,International Friendly,,,,,,
+3235,2010-05-30,Tunisia 1-1 France,International Friendly,,,,,,
+3236,2010-06-04,France 0-1 China,International Friendly,Raymond Domenech,Patrice Évra,Hugo Lloris | Bacary Sagna | Anthony Réveillère | William Gallas | Éric Abidal | Patrice Évra | Jérémy Toulalan | Yoann Gourcuff | Florent Malouda | Abou Diaby | Sidney Govou | Mathieu Valbuena | Nicolas Anelka | André-Pierre Gignac | Franck Ribéry | Thierry Henry,,27.6,37.7
+3237,2010-06-11,Uruguay 0-0 France,"2010 FIFA World Cup Final Tournament , Group A",,,,,,
+3238,2010-06-17,Mexico 2-0 France,"2010 FIFA World Cup Final Tournament , Group A",,,,,,
+3239,2010-06-22,South Africa 2-1 France,"2010 FIFA World Cup Final Tournament , Group A",,,,,,
+3240,2010-11-17,England 1-2 France,International Friendly,Fabio Capello,Rio Ferdinand,Ben Foster | Phil Jagielka | Kieran Gibbs | Stephen Warnock | Steven Gerrard | Peter Crouch | Rio Ferdinand | Micah Richards | Joleon Lescott | Theo Walcott | Adam Johnson | Jordan Henderson | Andy Carroll | Jay Bothroyd | Gareth Barry | Ashley Young | James Milner,,25.6,20.3
+3500,2012-02-29,Germany 1-2 France,International Friendly,Joachim Löw,Miroslav Klose,Tim Wiese | Jérôme Boateng | Dennis Aogo | Mats Hummels | Holger Badstuber | Benedikt Höwedes | Mesut Özil | Sami Khedira | Lars Bender | Toni Kroos | Marco Reus | Cacau | Miroslav Klose | Mario Gómez | André Schürrle | Thomas Müller,,24.5,24.3
+3559,2012-05-27,France 3-2 Iceland,International Friendly,,,,,,
+3572,2012-05-31,France 2-0 Serbia,International Friendly,Laurent Blanc,Hugo Lloris,Hugo Lloris | Anthony Réveillère | Laurent Koscielny | Philippe Mexès | Adil Rami | Gaël Clichy | Yohan Cabaye | Marvin Martin | Yann M'Vila | Alou Diarra | Florent Malouda | Hatem Ben Arfa | Karim Benzema | Olivier Giroud | Franck Ribéry | Jérémy Ménez | Samir Nasri,,26.4,25.0
+3596,2012-06-05,France 4-0 Estonia,International Friendly,Laurent Blanc,Hugo Lloris,Hugo Lloris | Patrice Évra | Philippe Mexès | Adil Rami | Mathieu Debuchy | Alou Diarra | Laurent Koscielny | Franck Ribéry | Marvin Martin | Florent Malouda | Olivier Giroud | Yohan Cabaye | Mathieu Valbuena | Samir Nasri | Hatem Ben Arfa | Karim Benzema | Jérémy Ménez,,26.7,26.4
+3606,2012-06-11,England 1-1 France,"2012 UEFA European Championship , Group D",,,,,,
+3614,2012-06-15,Ukraine 0-2 France,"2012 UEFA European Championship , Group D",,,,,,
+3623,2012-06-19,France 0-2 Sweden,"2012 UEFA European Championship , Group D",,,,,,
+3624,2012-06-23,France 0-2 Spain,"2012 UEFA European Championship , Quarterfinal",Laurent Blanc,Hugo Lloris,Hugo Lloris | Anthony Réveillère | Mathieu Debuchy | Jérémy Ménez | Gaël Clichy | Adil Rami | Laurent Koscielny | Florent Malouda | Samir Nasri | Franck Ribéry | Yohan Cabaye | Yann M'Vila | Olivier Giroud | Karim Benzema,,26.2,28.4
+3640,2012-08-15,France 0-0 Uruguay,International Friendly,Didier Deschamps,Hugo Lloris,Hugo Lloris | Mathieu Debuchy | Christophe Jallet | Patrice Évra | Mamadou Sakho | Mapou Yanga-Mbiwa | Franck Ribéry | Rio Mavuba | Étienne Capoue | Mathieu Valbuena | Jimmy Briand | Maxime Gonalons | Karim Benzema | Marvin Martin | Olivier Giroud | Bafétimbi Gomis,,25.9,17.2
+3681,2012-09-07,Finland 0-1 France,"2014 FIFA World Cup Qualification , Group I",,,,,,
+3709,2012-09-11,France 3-1 Belarus,"2014 FIFA World Cup Qualification , Group I",,,,,,
+3765,2012-10-16,Spain 1-1 France,"2014 FIFA World Cup Qualification , Group I",,,,,,
+3766,2012-10-12,France 0-1 Japan,International Friendly,,,,,,
+3771,2012-11-14,Italy 1-2 France,International Friendly,,,,,,
+3790,2013-03-22,France 3-1 Georgia,"2014 FIFA World Cup Qualification , Group I",,,,,,
+3814,2013-03-26,France 0-1 Spain,"2014 FIFA World Cup Qualification , Group I",,,,,,
+3845,2013-02-06,France 1-2 Germany,International Friendly,,,,,,
+3910,2013-06-09,Brazil 3-0 France,International Friendly,,,,,,
+3941,2013-08-14,Belgium 0-0 France,International Friendly,,,,,,
+3991,2013-09-06,Georgia 0-0 France,"2014 FIFA World Cup Qualification , Group I",,,,,,
+4002,2011-09-02,Albania 1-2 France,"UEFA Euro 2012 Qualifying , Group D",,,,,,
+4004,2011-10-07,France 3-0 Albania,"UEFA Euro 2012 Qualifying , Group D",Laurent Blanc,Hugo Lloris,Hugo Lloris | Mathieu Debuchy | Patrice Évra | Anthony Réveillère | Adil Rami | Younès Kaboul | Yohan Cabaye | Marvin Martin | Bafétimbi Gomis | Djibril Cissé | Samir Nasri | Florent Malouda | Yann M'Vila | Loïc Rémy,,26.1,20.2
+4043,2011-06-03,Belarus 1-1 France,"UEFA Euro 2012 Qualifying , Group D",,,,,,
+4069,2011-10-11,France 1-1 Bosnia & Herzegovina,"UEFA Euro 2012 Qualifying , Group D",,,,,,
+4076,2011-03-29,France 0-0 Croatia,International Friendly,Laurent Blanc,Alou Diarra,Hugo Lloris | Anthony Réveillère | Adil Rami | Mamadou Sakho | Philippe Mexès | Gaël Clichy | Alou Diarra | Blaise Matuidi | Yann M'Vila | Jérémy Ménez | Loïc Rémy | Samir Nasri | Yoann Gourcuff | Florent Malouda | Franck Ribéry | Karim Benzema | Kévin Gameiro,,24.9,19.5
+4150,2011-02-09,France 1-0 Brazil,International Friendly,,,,,,
+4151,2011-03-25,Luxembourg 0-2 France,"UEFA Euro 2012 Qualifying , Group D",,,,,,
+4152,2011-06-06,Ukraine 1-4 France,International Friendly,Oleh Blokhin,Anatolii Tymoshchuk,Andrii Pyatov | Vasyl Kobin | Anatolii Tymoshchuk | Oleksandr Kucher | Yevhen Khacheridi | Oleh Husyev | Ihor Khudobyak | Andrii Voronin | Artem Milevskyi | Vyacheslav Shevchuk | Ruslan Rotan | Serhii Nazarenko | Denys Kozhanov | Marko Devych | Yevhen Seleznyov | Mykola Ishchenko,,27.6,31.1
+4153,2011-06-09,Poland 0-1 France,International Friendly,,,,,,
+4154,2011-08-10,France 1-1 Chile,International Friendly,,,,,,
+4155,2011-09-06,Romania 0-0 France,"UEFA Euro 2012 Qualifying , Group D",,,,,,
+4156,2011-11-11,France 1-0 United States,International Friendly,Laurent Blanc,Hugo Lloris,Hugo Lloris | Mathieu Debuchy | Adil Rami | Laurent Koscielny | Jérémy Mathieu | Yann M'Vila | Maxime Gonalons | Alou Diarra | Franck Ribéry | Loïc Rémy | Jérémy Ménez | Kévin Gameiro | Olivier Giroud | Karim Benzema | Marvin Martin,,24.9,15.9
+4157,2011-11-15,France 0-0 Belgium,International Friendly,,,,,,
+6658,1950-11-01,France 3-3 Belgium,International Friendly,,,,,,
+6665,1950-12-10,France 5-2 Netherlands,International Friendly,,,,,,
+6682,1950-06-04,Belgium 4-1 France,International Friendly,,,,,,
+6686,1950-05-27,France 0-1 Scotland,International Friendly,,,,,,
+7477,1980-11-19,West Germany 4-1 France,International Friendly,,,,,,
+7502,1980-05-23,Soviet Union 1-0 France,International Friendly,,,,,,
+7544,1980-03-26,France 0-0 Netherlands,International Friendly,Michel Hidalgo,Michel Platini,Dominique Dropsy | Gérard Janvion | Léonard Specht | Marius Trésor | Maxime Bossis | Didier Christophe | Thierry Tusseau | Michel Platini | Dominique Bathenay | Gilles Rampillon | Alain Couriol | Éric Pécout | Didier Six | Olivier Rouyer,,24.9,14.4
+7555,1980-02-27,France 5-1 Greece,International Friendly,,,,,,
+7582,1980-10-11,Cyprus 0-7 France,"1982 FIFA World Cup Qualification , Group 2",,,,,,
+7593,1980-10-28,France 2-0 Rep. of Ireland,"1982 FIFA World Cup Qualification , Group 2",,,,,,
+7654,1981-02-18,Spain 1-0 France,International Friendly,,,,,,
+7687,1981-09-09,Belgium 2-0 France,"1982 FIFA World Cup Qualification , Group 2",,,,,,
+7705,1981-12-05,France 4-0 Cyprus,"1982 FIFA World Cup Qualification , Group 2",,,,,,
+7718,1981-11-18,France 2-0 Netherlands,"1982 FIFA World Cup Qualification , Group 2",,,,,,
+7720,1981-10-14,Rep. of Ireland 3-2 France,"1982 FIFA World Cup Qualification , Group 2",Eoin Hand,Liam Brady,Jim McDonagh | Dave Langan | David O'Leary | Kevin Moran | Chris Hughton | Ronnie Whelan | Mick Martin | Mark Lawrenson | Liam Brady | Frank Stapleton | Don Givens | Michael Robinson,,25.2,21.0
+7738,1981-03-25,Netherlands 1-0 France,"1982 FIFA World Cup Qualification , Group 2",,,,,,
+7742,1981-04-29,France 3-2 Belgium,"1982 FIFA World Cup Qualification , Group 2",,,,,,
+7792,1981-05-15,France 1-3 Brazil,International Friendly,Michel Hidalgo,Christian Lopez,Dominique Dropsy | Jean Castaneda | Gérard Janvion | Christian Lopez | Marius Trésor | Léonard Specht | Maxime Bossis | Jean-Amadou Tigana | Philippe Anziani | Patrick Delamontagne | Alain Moizan | Bernard Genghini | Olivier Rouyer | Patrice Lecornu | Didier Six,,25.5,15.6
+7800,1982-07-10,France 2-3 Poland,"1982 FIFA World Cup Final Tournament , For 3rd place",Michel Hidalgo,Marius Trésor,Jean Castaneda | Manuel Amoros | Gérard Janvion | Christian Lopez | Marius Trésor | Philippe Mahut | Jean-Amadou Tigana | Didier Six | Jean-François Larios | Gérard Soler | René Girard | Bruno Bellone | Alain Couriol,,26.0,21.1
+7802,1982-07-08,"France 3-3 West Germany after extra time, 4:5 on penalty kicks","1982 FIFA World Cup Final Tournament , Semifinal",,,,,,
+7803,1982-07-04,France 4-1 Northern Ireland,"1982 FIFA World Cup Final Tournament , Group D",,,,,,
+7812,1982-08-31,France 0-4 Poland,International Friendly,Michel Hidalgo,Marius Trésor,Jean-Luc Ettori | Manuel Amoros | Gérard Janvion | Marius Trésor | Maxime Bossis | Philippe Mahut | Jean-Amadou Tigana | Dominique Bijotat | Jean-Marc Ferreri | Bernard Genghini | Gérard Soler | Patrick Delamontagne | Yannick Stopyra | Daniel Bravo,,24.6,16.3
+7828,1982-06-21,Kuwait 1-4 France,"1982 FIFA World Cup Final Tournament , Group 4",Michel Hidalgo,Michel Platini,Jean-Luc Ettori | Manuel Amoros | Gérard Janvion | Christian Lopez | Maxime Bossis | Bernard Genghini | Alain Giresse | Michel Platini | René Girard | Gérard Soler | Bernard Lacombe | Didier Six | Marius Trésor,,27.2,24.3
+7833,1982-06-24,Czechoslovakia 1-1 France,"1982 FIFA World Cup Final Tournament , Group 4",,,,,,
+7838,1982-06-28,Austria 0-1 France,"1982 FIFA World Cup Final Tournament , Group D",,,,,,
+7879,1982-11-10,Netherlands 1-2 France,International Friendly,,,,,,
+7894,1982-03-24,France 4-0 Northern Ireland,International Friendly,,,,,,
+7909,1982-04-28,France 0-1 Peru,International Friendly,,,,,,
+7927,1982-02-23,France 2-0 Italy,International Friendly,,,,,,
+7937,1982-06-02,France 0-1 Wales,International Friendly,,,,,,
+7945,1982-06-16,England 3-1 France,"1982 FIFA World Cup Final Tournament , Group 4",,,,,,
+7963,1982-05-14,France 0-0 Bulgaria,International Friendly,,,,,,
+7988,1982-10-06,France 1-0 Hungary,International Friendly,Michel Hidalgo,Michel Platini,Jean Castaneda | Maxime Bossis | Marius Trésor | Philippe Mahut | Thierry Tusseau | Alain Giresse | Jean-Amadou Tigana | Alain Couriol | Bernard Genghini | Jean-Marc Ferreri | Laurent Roussey | Gérard Janvion | Michel Platini | Didier Six | Gérard Soler,,25.9,22.6
+7999,1983-09-07,Denmark 3-1 France,International Friendly,,,,,,
+8007,1983-10-05,France 1-1 Spain,International Friendly,,,,,,
+8073,1983-11-12,Yugoslavia 0-0 France,International Friendly,,,,,,
+8080,1983-03-23,France 1-1 Soviet Union,International Friendly,Michel Hidalgo,Maxime Bossis,Jean-Pierre Tempet | Patrick Battiston | Philippe Mahut | Thierry Tusseau | Maxime Bossis | Manuel Amoros | Jean-Marc Ferreri | Luis Fernandez | Alain Giresse | Michel Platini | Jean-Amadou Tigana | Yannick Stopyra | Loïc Amisse | Dominique Rocheteau,,25.6,18.1
+8086,1983-02-16,Portugal 0-3 France,International Friendly,,,,,,
+8129,1983-05-31,Belgium 1-1 France,Fédération Luxembourgeoise de Football 75th Anniversary,,,,,,
+8140,1983-04-23,France 4-0 Yugoslavia,International Friendly,Michel Hidalgo,Maxime Bossis,Jean-Pierre Tempet | Manuel Amoros | Thierry Tusseau | Yvon Le Roux | Maxime Bossis | Luis Fernandez | Jean-Amadou Tigana | José Touré | Bernard Genghini | Jean-Marc Ferreri | Yannick Stopyra | Dominique Rocheteau | Bruno Bellone | Didier Six,,24.2,15.7
+8173,1984-06-19,France 3-2 Yugoslavia,"1984 UEFA European Championship , Group A",,,,,,
+8177,1984-06-23,France 3-2 Portugal after extra time,"1984 UEFA European Championship , Semifinal",,,,,,
+8179,1984-06-27,France 2-0 Spain,"1984 UEFA European Championship , Final",,,,,,
+8195,1984-11-21,France 1-0 Bulgaria,"1986 FIFA World Cup Qualification , Group 4",,,,,,
+8203,1984-04-18,France 1-0 West Germany,International Friendly,,,,,,
+8210,1984-12-08,France 2-0 East Germany,"1986 FIFA World Cup Qualification , Group 4",,,,,,
+8222,1984-10-13,Luxembourg 0-4 France,"1986 FIFA World Cup Qualification , Group 4",,,,,,
+8247,1984-02-29,France 2-0 England,International Friendly,,,,,,
+8256,1984-03-28,France 1-0 Austria,International Friendly,Michel Hidalgo,Alain Giresse,Joël Bats | Philippe Bergeroo | Patrick Battiston | Yvon Le Roux | Maxime Bossis | Manuel Amoros | Alain Giresse | Jean-Amadou Tigana | Luis Fernandez | Bernard Genghini | Bernard Lacombe | Dominique Rocheteau | Bruno Bellone | Didier Six,,26.9,23.4
+8286,1984-06-01,France 2-0 Scotland,International Friendly,,,,,,
+8296,1984-06-12,France 1-0 Denmark,"1984 UEFA European Championship , Group A",Michel Hidalgo,Michel Platini,Joël Bats | Patrick Battiston | Yvon Le Roux | Jean-François Domergue | Maxime Bossis | Manuel Amoros | Jean-Amadou Tigana | Alain Giresse | Michel Platini | Luis Fernandez | Bernard Lacombe | Bruno Bellone,,26.5,25.0
+8301,1984-06-16,France 5-0 Belgium,"1984 UEFA European Championship , Group A",,,,,,
+8352,1985-09-11,East Germany 2-0 France,"1986 FIFA World Cup Qualification , Group 4",Bernd Stange,Rene Müller,Rene Müller | Frank Rohde | Ronald Kreer | Carsten Sänger | Uwe Zötzsche | Jörg Stübner | Ralf Minge | Matthias Liebers | Andreas Thom | Ulf Kirsten | Rainer Ernst,,23.1,16.6
+8370,1985-08-21,France 2-0 Uruguay,Artemio Franchi Trophy 1985,,,,,,
+8412,1985-11-16,France 2-0 Yugoslavia,"1986 FIFA World Cup Qualification , Group 4",Henri Michel,Michel Platini,Joël Bats | Manuel Amoros | William Ayache | Yvon Le Roux | Patrick Battiston | Luis Fernandez | Jean-Amadou Tigana | Alain Giresse | José Touré | Michel Platini | Dominique Rocheteau | Yannick Stopyra,,27.1,29.1
+8415,1985-10-30,France 6-0 Luxembourg,"1986 FIFA World Cup Qualification , Group 4",,,,,,
+8468,1985-05-02,Bulgaria 2-0 France,"1986 FIFA World Cup Qualification , Group 4",Ivan Vutsov,Georgi Dimitrov,Borislav Mihaylov | Plamen Nikolov | Nikolay Arabov | Georgi Dimitrov | Petar Petrov | Radoslav Zdravkov | Plamen Getov | Atanas Pashev | Nasko Sirakov | Ayan Sadakov | Boycho Velichkov | Andrey Zhelyazkov | Stoycho Mladenov,,25.9,30.8
+8482,1985-04-03,Yugoslavia 0-0 France,"1986 FIFA World Cup Qualification , Group 4",,,,,,
+8507,1986-08-19,Switzerland 2-0 France,International Friendly,,,,,,
+8516,1986-09-10,Iceland 0-0 France,"UEFA Euro 1988 Qualifying , Group 3",Sigfried Held,Atli Eðvaldsson,Bjarni Sigurðsson | Ágúst Jónsson | Gunnar Gíslason | Sævar Jónsson | Sigurður Jónsson | Ómar Torfason | Ragnar Margeirsson | Ásgeir Sigurvinsson | Atli Eðvaldsson | Arnór Guðjohnsen | Pétur Pétursson,,26.0,22.6
+8534,1986-06-17,France 2-0 Italy,"1986 FIFA World Cup Final Tournament , Round of 16",,,,,,
+8537,1986-06-21,"Brazil 1-1 France after extra time, 3:4 on penalty kicks","1986 FIFA World Cup Final Tournament , Quarterfinal",,,,,,
+8541,1986-06-25,France 0-2 West Germany,"1986 FIFA World Cup Final Tournament , Semifinal",,,,,,
+8543,1986-06-28,Belgium 2-4 France,"1986 FIFA World Cup Final Tournament , For 3rd place",,,,,,
+8564,1986-11-19,East Germany 0-0 France,"UEFA Euro 1988 Qualifying , Group 3",Bernd Stange,Rene Müller,Rene Müller | Dirk Stahmann | Detlef Schößler | Frank Rohde | Matthias Döschner | Richard Steinmann | Hans Richter | Jörg Stübner | Matthias Liebers | Andreas Thom | Ulf Kirsten | Matthias Sammer | Frank Pastor,,24.2,18.8
+8574,1986-10-11,France 0-2 Soviet Union,"UEFA Euro 1988 Qualifying , Group 3",,,,,,
+8609,1986-03-26,France 2-0 Argentina,International Friendly,,,,,,
+8643,1986-02-26,France 0-0 Northern Ireland,International Friendly,,,,,,
+8655,1986-06-05,France 1-1 Soviet Union,"1986 FIFA World Cup Final Tournament , Group C",,,,,,
+8665,1986-06-09,France 3-0 Hungary,"1986 FIFA World Cup Final Tournament , Group C",,,,,,
+8682,1986-06-01,Canada 0-1 France,"1986 FIFA World Cup Final Tournament , Group C",,,,,,
+8699,1987-08-12,West Germany 2-1 France,International Friendly,,,,,,
+8732,1987-09-09,Soviet Union 1-1 France,"UEFA Euro 1988 Qualifying , Group 3",Valerii Lobanovskyi,Rinat Dasayev,Rinat Dasayev | Viktor Losev | Vagiz Khidiyatullin | Oleh Kuznetsov | Vasiliy Rats | Vadim Tishchenko | Igor Belanov | Hennadii Lytovchenko | Pavel Yakovenko | Syarhey Aleynikaw | Oleh Protasov | Igor Dobrovolskiy | Oleksii Mykhaylychenko,,24.8,20.1
+8739,1987-11-18,France 0-1 East Germany,"UEFA Euro 1988 Qualifying , Group 3",,,,,,
+8757,1987-10-14,France 1-1 Norway,"UEFA Euro 1988 Qualifying , Group 3",,,,,,
+8827,1987-06-16,Norway 2-0 France,"UEFA Euro 1988 Qualifying , Group 3",,,,,,
+8840,1987-04-29,France 2-0 Iceland,"UEFA Euro 1988 Qualifying , Group 3",Henri Michel,Michel Platini,Joël Bats | Jean-Christophe Thouvenel | Basile Boli | Jean-François Domergue | Manuel Amoros | José Touré | Luis Fernandez | Michel Platini | Gérald Passi | Carmelo Micciche | Yannick Stopyra | Jean-Pierre Papin,,25.9,21.0
+8850,1988-02-05,France 2-1 Morocco,"Tournoi de France 1988 , Final",,,,,,
+8853,1988-02-02,France 2-1 Switzerland,"Tournoi de France 1988 , Semifinal",,,,,,
+8856,1988-01-27,Israel 1-1 France,International Friendly,Miljenko Mihić,Uri Malmilian,Avi Hadad | Ofer Fabian | Avi Cohen | Avi Cohen | Nir Alon | Igal Hilel | Uri Malmilian | Nir Klinger | Mordechai Ivanir | Daniel Brailovsky | Shalom Tikva | Moshe Eisenberg | Ronny Rosenthal,,25.1,13.5
+8871,1988-09-28,France 1-0 Norway,"1990 FIFA World Cup Qualification , Group 5",,,,,,
+8880,1988-08-24,France 1-1 Czechoslovakia,International Friendly,Henri Michel,Manuel Amoros,Joël Bats | Luc Sonor | Bernard Casoni | Sylvain Kastendeuch | Manuel Amoros | Franck Sauzée | Pascal Despeyroux | Gérald Passi | Philippe Vercruysse | Bernard Pardo | Jean-Pierre Papin | Stéphane Paille,,25.1,12.4
+8907,1988-11-19,Yugoslavia 3-2 France,"1990 FIFA World Cup Qualification , Group 5",,,,,,
+8932,1988-10-22,Cyprus 1-1 France,"1990 FIFA World Cup Qualification , Group 5",Panikos Iakovou,Giannakis Giangoudakis,Giorgos Pantziaras | Giorgos Christodoulou | Andreas Stavrou | Kostas Miamiliotis | Pambos Pittas | Kostas Petsas | Giannakis Giangoudakis | Floros Nikolaou | Andreas Kantilos | Pavlos Savva | Evagoras Christofi | Giannos Ioannou,,26.4,11.5
+8957,1988-04-27,Northern Ireland 0-0 France,International Friendly,,,,,,
+8977,1988-03-23,France 2-1 Spain,International Friendly,,,,,,
+9064,1989-04-29,France 0-0 Yugoslavia,"1990 FIFA World Cup Qualification , Group 5",Michel Platini,Manuel Amoros,Joël Bats | Manuel Amoros | Patrick Battiston | Basile Boli | Laurent Blanc | Franck Sauzée | Jean-Philippe Durand | Christophe Cocard | Stéphane Paille | Daniel Xuereb | Didier Deschamps | Luc Sonor | Christian Perez,,25.5,17.3
+9086,1989-02-07,Rep. of Ireland 0-0 France,International Friendly,,,,,,
+9097,1989-03-08,Scotland 2-0 France,"1990 FIFA World Cup Qualification , Group 5",,,,,,
+9124,1989-10-11,France 3-0 Scotland,"1990 FIFA World Cup Qualification , Group 5",Michel Platini,Joël Bats,Joël Bats | Franck Silvestre | Yvon Le Roux | Bernard Casoni | Éric Di Meco | Franck Sauzée | Bernard Pardo | Didier Deschamps | Jean-Philippe Durand | Jean-Marc Ferreri | Christian Perez | Daniel Bravo | Éric Cantona,,25.9,13.2
+9144,1989-11-18,France 2-0 Cyprus,"1990 FIFA World Cup Qualification , Group 5",Michel Platini,Manuel Amoros,Joël Bats | Franck Silvestre | Bernard Casoni | Didier Deschamps | Manuel Amoros | Franck Sauzée | Bernard Pardo | Jean-Marc Ferreri | Christian Perez | Laurent Blanc | Jean-Pierre Papin | Éric Cantona,,25.5,18.6
+9193,1989-09-05,Norway 1-1 France,"1990 FIFA World Cup Qualification , Group 5",,,,,,
+9199,1989-08-16,Sweden 2-4 France,International Friendly,,,,,,
+9217,1990-09-05,Iceland 1-2 France,"UEFA Euro 1992 Qualifying , Group 1",,,,,,
+9224,1990-08-15,France 0-0 Poland,International Friendly,Michel Platini,Manuel Amoros,Bruno Martini | Manuel Amoros | Jean-Philippe Durand | Franck Sauzée | Emmanuel Petit | Bernard Casoni | Bernard Pardo | Luis Fernandez | Basile Boli | Jean-Marc Ferreri | Pascal Vahirua | Christian Perez | Éric Cantona | Jean-Pierre Papin,,26.1,20.1
+9270,1990-11-17,Albania 0-1 France,"UEFA Euro 1992 Qualifying , Group 1",,,,,,
+9277,1990-01-21,Kuwait 0-1 France,Kuwait Tournament 1990,,,,,,
+9278,1990-01-24,France 3-0 East Germany,Kuwait Tournament 1990,,,,,,
+9293,1990-10-13,France 2-1 Czecho-Slovakia,"UEFA Euro 1992 Qualifying , Group 1",,,,,,
+9334,1990-02-28,France 2-1 West Germany,International Friendly,,,,,,
+9354,1990-03-28,Hungary 1-3 France,International Friendly,,,,,,
+9438,1991-08-14,Poland 1-5 France,International Friendly,,,,,,
+9445,1991-09-04,Czecho-Slovakia 1-2 France,"UEFA Euro 1992 Qualifying , Group 1",,,,,,
+9454,1991-11-20,France 3-1 Iceland,"UEFA Euro 1992 Qualifying , Group 1",,,,,,
+9469,1991-10-12,Spain 1-2 France,"UEFA Euro 1992 Qualifying , Group 1",,,,,,
+9533,1991-03-30,France 5-0 Albania,"UEFA Euro 1992 Qualifying , Group 1",,,,,,
+9541,1991-02-20,France 3-1 Spain,"UEFA Euro 1992 Qualifying , Group 1",,,,,,
+9555,1992-11-14,France 2-1 Finland,"1994 FIFA World Cup Qualification , Group 6",,,,,,
+9581,1992-08-26,France 0-2 Brazil,International Friendly,,,,,,
+9592,1992-06-10,Sweden 1-1 France,"1992 UEFA European Championship , Group 1",Tommy Svensson,Jonas Thern,Thomas Ravelli | Roland Nilsson | Jan Eriksson | Patrik Andersson | Joachim Björklund | Stefan Schwarz | Klas Ingesson | Jonas Thern | Anders Limpar | Tomas Brolin | Kennet Andersson | Martin Dahlin,,24.3,25.6
+9595,1992-06-05,France 1-1 Netherlands,International Friendly,,,,,,
+9626,1992-09-09,Bulgaria 2-0 France,"1994 FIFA World Cup Qualification , Group 6",,,,,,
+9641,1992-10-14,France 2-0 Austria,"1994 FIFA World Cup Qualification , Group 6",,,,,,
+9677,1992-02-19,England 2-0 France,International Friendly,,,,,,
+9700,1992-03-25,France 3-3 Belgium,International Friendly,Michel Platini,Franck Sauzée,Bruno Martini | Jocelyn Angloma | Basile Boli | Bernard Casoni | Emmanuel Petit | Jean-Philippe Durand | Franck Sauzée | Manuel Amoros | Didier Deschamps | Christian Perez | Jean-Pierre Papin | Éric Cantona | Pascal Vahirua | Luis Fernandez,,27.2,25.9
+9707,1992-06-17,Denmark 2-1 France,"1992 UEFA European Championship , Group 1",,,,,,
+9733,1992-05-27,Switzerland 2-1 France,International Friendly,,,,,,
+9743,1992-06-14,England 0-0 France,"1992 UEFA European Championship , Group 1",,,,,,
+9755,1993-02-17,Israel 0-4 France,"1994 FIFA World Cup Qualification , Group 6",,,,,,
+9805,1993-09-08,Finland 0-2 France,"1994 FIFA World Cup Qualification , Group 6",,,,,,
+9828,1993-07-28,France 3-1 Russia,International Friendly,Gérard Houllier,Jean-Pierre Papin,Bruno Martini | Bernard Lama | Alain Roche | Emmanuel Petit | Xavier Gravelaine | Basile Boli | Jean-Luc Dogon | Laurent Blanc | Paul Le Guen | Didier Deschamps | Franck Sauzée | Reynald Pedros | Jean-Pierre Papin | Corentin Martins | Bixente Lizarazu | Éric Cantona,,25.9,18.1
+9831,1993-08-22,Sweden 1-1 France,"1994 FIFA World Cup Qualification , Group 6",,,,,,
+9863,1993-10-13,France 2-3 Israel,"1994 FIFA World Cup Qualification , Group 6",,,,,,
+9868,1993-04-28,France 2-1 Sweden,"1994 FIFA World Cup Qualification , Group 6",Gérard Houllier,Franck Sauzée,Bernard Lama | Jocelyn Angloma | Basile Boli | Laurent Blanc | Emmanuel Petit | Franck Sauzée | Paul Le Guen | Corentin Martins | Bixente Lizarazu | Didier Deschamps | Éric Cantona | David Ginola | Pascal Vahirua,,25.9,17.7
+9887,1993-03-27,Austria 0-1 France,"1994 FIFA World Cup Qualification , Group 6",,,,,,
+9933,1993-11-17,France 1-2 Bulgaria,"1994 FIFA World Cup Qualification , Group 6",,,,,,
+9954,1994-05-26,Australia 0-1 France,Kirin Cup 1994,,,,,,
+9960,1994-09-07,Slovakia 0-0 France,"UEFA Euro 1996 Qualifying , Group 1",Jozef Vengloš,Ľubomír Moravčík,Ladislav Molnár | Tomáš Stúpala | Miloš Glonek | Marián Zeman | Vladimír Kinder | Róbert Tomaschek | Ondrej Krištofík | Dušan Tittel | Vladislav Zvara | Marek Penksa | Ľubomír Moravčík | Štefan Rusnák | Vladimír Weiss,,25.5,4.6
+9998,1994-08-17,France 2-2 Czech Republic,International Friendly,,,,,,
+10008,1994-12-13,Azerbaijan 0-2 France,"UEFA Euro 1996 Qualifying , Group 1",Ağasəlim Mircavadov,Şahin Diniyev,Aleksandr Jidkov | Elxan Həsənov | Füzuli Allahverdiyev | Faiq Cabbarov | Emin Ağayev | Yaşar Vahabzadə | Rasim Abuşev | Yunis Hüseynov | Şahin Diniyev | Arif Əsədov | Vladislav Qədirov | Vəli Qasımov | Vidadi Rzayev | Samir Ələkbərov,,27.1,6.5
+10062,1994-11-16,Poland 0-0 France,"UEFA Euro 1996 Qualifying , Group 1",,,,,,
+10091,1994-03-22,France 3-1 Chile,International Friendly,,,,,,
+10139,1994-02-16,Italy 0-1 France,International Friendly,,,,,,
+10214,1994-05-29,Japan 1-4 France,Kirin Cup 1994,,,,,,
+10231,1995-09-06,France 10-0 Azerbaijan,"UEFA Euro 1996 Qualifying , Group 1",,,,,,
+10235,1995-08-16,France 1-1 Poland,"UEFA Euro 1996 Qualifying , Group 1",,,,,,
+10258,1995-07-22,Norway 0-0 France,International Friendly,,,,,,
+10296,1995-11-15,France 2-0 Israel,"UEFA Euro 1996 Qualifying , Group 1",Aimé Jacquet,Vincent Guérin,Bernard Lama | Jocelyn Angloma | Marcel Desailly | Frank Lebœuf | Éric Di Meco | Bixente Lizarazu | Christian Karembeu | Marc Keller | Didier Deschamps | Vincent Guérin | Zinédine Zidane | Youri Djorkaeff | Mickaël Madar | Patrice Loko,,27.3,14.9
+10321,1995-10-11,Romania 1-3 France,"UEFA Euro 1996 Qualifying , Group 1",,,,,,
+10337,1995-03-29,Israel 0-0 France,"UEFA Euro 1996 Qualifying , Group 1",,,,,,
+10374,1995-01-18,Netherlands 0-1 France,International Friendly,,,,,,
+10424,1995-04-26,France 4-0 Slovakia,"UEFA Euro 1996 Qualifying , Group 1",Aimé Jacquet,Didier Deschamps,Bernard Lama | Jocelyn Angloma | Laurent Blanc | Alain Roche | Éric Di Meco | Vincent Guérin | Didier Deschamps | Marcel Desailly | Zinédine Zidane | Youri Djorkaeff | David Ginola | Patrice Loko,,27.6,18.2
+10488,1996-11-09,Denmark 1-0 France,International Friendly,Bo Johansson,Peter Schmeichel,Peter Schmeichel | Jacob Laursen | Søren Colding | Marc Rieper | Jakob Friis-Hansen | Jan Heintze | Thomas Helveg | Per Frandsen | Peter Nielsen | Allan Nielsen | Michael Schjønberg | Per Pedersen | Søren Andersen | Peter Møller | Miklos Molnar,,27.1,18.5
+10494,1996-10-09,France 4-0 Turkey,International Friendly,,,,,,
+10515,1996-08-31,France 2-0 Mexico,International Friendly,,,,,,
+10563,1996-06-05,France 2-0 Armenia,International Friendly,,,,,,
+10566,1996-06-15,France 1-1 Spain,"1996 UEFA European Championship , Group B",,,,,,
+10572,1996-06-10,France 1-0 Romania,"1996 UEFA European Championship , Group B",Aimé Jacquet,Didier Deschamps,Bernard Lama | Lilian Thuram | Laurent Blanc | Marcel Desailly | Éric Di Meco | Bixente Lizarazu | Christian Karembeu | Didier Deschamps | Vincent Guérin | Zinédine Zidane | Alain Roche | Youri Djorkaeff | Christophe Dugarry | Patrice Loko,,27.4,23.1
+10590,1996-03-27,Belgium 0-2 France,International Friendly,,,,,,
+10605,1996-06-18,Bulgaria 1-3 France,"1996 UEFA European Championship , Group B",,,,,,
+10606,1996-06-26,"Czech Republic 0-0 France after extra time, 6:5 on penalty kicks","1996 UEFA European Championship , Semifinal",,,,,,
+10612,1996-06-22,"France 0-0 Netherlands after extra time, 5:4 on penalty kicks","1996 UEFA European Championship , Quarterfinal",Aimé Jacquet,Didier Deschamps,Bernard Lama | Lilian Thuram | Laurent Blanc | Marcel Desailly | Bixente Lizarazu | Christian Karembeu | Didier Deschamps | Vincent Guérin | Zinédine Zidane | Youri Djorkaeff | Patrice Loko | Christophe Dugarry | Reynald Pedros,,26.7,25.7
+10635,1996-06-01,Germany 0-1 France,International Friendly,,,,,,
+10663,1996-05-29,France 2-0 Finland,International Friendly,,,,,,
+10684,1996-01-24,France 3-2 Portugal,International Friendly,Aimé Jacquet,Marcel Desailly,Bernard Lama | Jocelyn Angloma | Sabri Lamouchi | Marcel Desailly | Frank Lebœuf | Éric Di Meco | Christian Karembeu | Didier Deschamps | Zinédine Zidane | Vincent Guérin | Reynald Pedros | Youri Djorkaeff | Patrice Loko | Cyrille Pouget,,26.9,15.4
+10693,1996-02-21,France 3-1 Greece,International Friendly,,,,,,
+10718,1997-04-02,France 1-0 Sweden,International Friendly,,,,,,
+10731,1997-06-07,France 0-1 England,Tournoi de France 1997,,,,,,
+10735,1997-06-03,France 1-1 Brazil,Tournoi de France 1997,,,,,,
+10772,1997-01-22,Portugal 0-2 France,International Friendly,Artur Jorge,Vítor Baía,Vítor Baía | Sérgio Conceição | Fernando Couto | Hélder Cristóvão | Jorge Costa | Dimas Teixeira | Jorge Cadete | Oceano Cruz | Domingos Paciência | Paulo Bento | Rui Costa | Ricardo Sá Pinto | Paulinho Santos | Luís Figo | Capucho | João Vieira Pinto,,26.1,25.8
+10785,1997-02-26,France 2-1 Netherlands,International Friendly,,,,,,
+10792,1997-06-11,France 2-2 Italy,Tournoi de France 1997,Aimé Jacquet,Didier Deschamps,Lionel Charbonnier | Lilian Thuram | Frank Lebœuf | Marcel Desailly | Bruno N'Gotty | Bixente Lizarazu | Didier Deschamps | Christian Karembeu | Patrick Vieira | Ibrahim Ba | Zinédine Zidane | Christophe Dugarry | Florian Maurice | Youri Djorkaeff,,25.9,20.3
+10829,1997-10-11,France 2-1 South Africa,International Friendly,,,,,,
+10868,1997-11-12,France 2-1 Scotland,International Friendly,Aimé Jacquet,Didier Deschamps,Fabien Barthez | Lilian Thuram | Laurent Blanc | Marcel Desailly | Pierre Laigle | Vincent Candela | Didier Deschamps | Emmanuel Petit | Alain Boghossian | Ibrahim Ba | Franck Gava | Zinédine Zidane | Lilian Laslandes | Youri Djorkaeff | Stéphane Guivarc'h,,26.9,20.3
+10971,1998-09-05,Iceland 1-1 France,"UEFA Euro 2000 Qualifying , Group 4",,,,,,
+11000,1998-07-12,France 3-0 Brazil,"1998 FIFA World Cup Final Tournament , Final",Aimé Jacquet,Didier Deschamps,Fabien Barthez | Lilian Thuram | Frank Lebœuf | Marcel Desailly | Bixente Lizarazu | Didier Deschamps | Emmanuel Petit | Youri Djorkaeff | Patrick Vieira | Christian Karembeu | Alain Boghossian | Zinédine Zidane | Stéphane Guivarc'h | Christophe Dugarry,,27.2,31.8
+11002,1998-07-08,France 2-1 Croatia,"1998 FIFA World Cup Final Tournament , Semifinal",,,,,,
+11006,1998-07-03,"France 0-0 Italy after extra time, 4:3 on penalty kicks","1998 FIFA World Cup Final Tournament , Quarterfinal",,,,,,
+11019,1998-08-19,Austria 2-2 France,International Friendly,,,,,,
+11051,1998-01-28,France 1-0 Spain,International Friendly,,,,,,
+11071,1998-10-14,France 2-0 Andorra,"UEFA Euro 2000 Qualifying , Group 4",,,,,,
+11080,1998-10-10,Russia 2-3 France,"UEFA Euro 2000 Qualifying , Group 4",Anatoliy Byshovets,Viktor Onopko,Sergey Ovchinnikov | Dmitriy Khlestov | Viktor Onopko | Yevgeniy Varlamov | Igor Yanovskiy | Valeriy Karpin | Dmitriy Alenitchev | Sergey Semak | Yegor Titov | Aleksandr Mostovoy | Andrey Tikhonov | Vladimir Beschastnykh | Aleksey Gerasimenko,,25.8,23.6
+11082,1998-06-28,France 1-0 Paraguay,"1998 FIFA World Cup Final Tournament , Round of 16",,,,,,
+11115,1998-04-22,Sweden 0-0 France,International Friendly,,,,,,
+11122,1998-05-29,Morocco 2-2 France,King Hassan II Tournament 1998,,,,,,
+11133,1998-05-27,Belgium 0-1 France,King Hassan II Tournament 1998,,,,,,
+11140,1998-03-25,Russia 1-0 France,International Friendly,Boris Ignatyev,Viktor Onopko,Aleksandr Filimonov | Dmitriy Khlestov | Yuriy Nikiforov | Yuriy Kovtun | Igor Chugaynov | Igor Yanovskiy | Andrey Kanchelskis | Dmitriy Khokhlov | Dmitriy Alenitchev | Viktor Onopko | Aleksey Gerasimenko | Sergey Yuran | Yevgeniy Kharlachyov | Igor Kolyvanov,,26.4,26.2
+11184,1998-06-18,France 4-0 Saudi Arabia,"1998 FIFA World Cup Final Tournament , Group C",Aimé Jacquet,Didier Deschamps,Fabien Barthez | Bixente Lizarazu | Marcel Desailly | Laurent Blanc | Lilian Thuram | Alain Boghossian | Zinédine Zidane | Didier Deschamps | Thierry Henry | Robert Pirès | Bernard Diomède | Youri Djorkaeff | Christophe Dugarry | David Trezeguet,,26.1,29.6
+11192,1998-02-25,France 3-3 Norway,International Friendly,Aimé Jacquet,Didier Deschamps,Fabien Barthez | Lilian Thuram | Laurent Blanc | Marcel Desailly | Robert Pirès | Didier Deschamps | Alain Boghossian | Bernard Diomède | Youri Djorkaeff | Zinédine Zidane | Claude Makélélé | Stéphane Guivarc'h | David Trezeguet,,26.4,22.8
+11206,1998-06-24,France 2-1 Denmark,"1998 FIFA World Cup Final Tournament , Group C",,,,,,
+11232,1998-06-12,France 3-0 South Africa,"1998 FIFA World Cup Final Tournament , Group C",Aimé Jacquet,Didier Deschamps,Fabien Barthez | Lilian Thuram | Laurent Blanc | Marcel Desailly | Bixente Lizarazu | Didier Deschamps | Emmanuel Petit | Alain Boghossian | Zinédine Zidane | Youri Djorkaeff | David Trezeguet | Stéphane Guivarc'h | Christophe Dugarry | Thierry Henry,,26.6,29.4
+11234,1998-06-05,Finland 0-1 France,International Friendly,,,,,,
+11268,1999-09-08,Armenia 2-3 France,"UEFA Euro 2000 Qualifying , Group 4",Souren Barseghyan,Vardan Khachatryan,Roman Berezovsky | Arthur Mkrtchyan | Vardan Khachatryan | Sargis Hovsepyan | Romik Khachatryan | Artur Kocharyan | Tigran Yesayan | Tigran Petrosyants | Hayk Harutyunyan | Razmik Grigoryan | Albert Sargsyan | Armen Shahgeldyan | Karapet Mikaelyan | Marcelo Devani,,25.5,15.2
+11273,1999-09-04,Ukraine 0-0 France,"UEFA Euro 2000 Qualifying , Group 4",,,,,,
+11297,1999-08-18,Northern Ireland 0-1 France,International Friendly,,,,,,
+11315,1999-11-13,France 3-0 Croatia,International Friendly,,,,,,
+11378,1999-10-09,France 3-2 Iceland,"UEFA Euro 2000 Qualifying , Group 4",,,,,,
+11386,1999-03-27,France 0-0 Ukraine,"UEFA Euro 2000 Qualifying , Group 4",,,,,,
+11417,1999-03-31,France 2-0 Armenia,"UEFA Euro 2000 Qualifying , Group 4",,,,,,
+11427,1999-02-10,England 0-2 France,International Friendly,,,,,,
+11433,1999-01-20,France 1-0 Morocco,International Friendly,,,,,,
+11453,1999-06-05,France 2-3 Russia,"UEFA Euro 2000 Qualifying , Group 4",,,,,,
+11481,1999-06-09,Andorra 0-1 France,"UEFA Euro 2000 Qualifying , Group 4",,,,,,
+11540,1970-04-08,France 1-1 Bulgaria,International Friendly,Georges Boulogne,Jean Djorkaeff,Georges Carnus | Jean Djorkaeff | Jean-Paul Rostagni | Jacques Novi | Bernard Bosquier | José Broissart | Jean-Noël Huck | Jean-Claude Bras | Henri Michel | Hervé Revelli | Charly Loubet | Georges Bereta | Serge Chiesa,,23.7,10.8
+11552,1970-04-28,France 2-0 Romania,International Friendly,Georges Boulogne,Jean Djorkaeff,Georges Carnus | Jean Djorkaeff | Jacques Novi | Bernard Bosquier | Jean-Paul Rostagni | Jean-Claude Bras | Henri Michel | Jean-Noël Huck | Georges Bereta | Hervé Revelli | Charly Loubet,,24.2,13.0
+11554,1970-05-03,Switzerland 2-1 France,International Friendly,,,,,,
+11605,1970-09-05,France 3-0 Czechoslovakia,International Friendly,,,,,,
+11615,1970-10-07,Austria 1-0 France,International Friendly,,,,,,
+11633,1970-11-11,France 3-1 Norway,"UEFA Euro 1972 Qualifying , Group 2",,,,,,
+11636,1970-11-15,Belgium 1-2 France,International Friendly,Raymond Goethals,Léon Semmeling,Christian Piot | Fons Bastijns | Nico Dewalque | Léon Jeck | Jean Thissen | Wilfried Van Moer | Erwin Vandendaele | Jean Dockx | Léon Semmeling | Johnny Thio | Pierre Carteus | Jacques Teugels,,25.3,9.9
+11651,1971-01-08,Argentina 3-4 France,International Friendly,,,,,,
+11652,1971-01-13,Argentina 2-0 France,International Friendly,Georges Boulogne,Jean Djorkaeff,Georges Carnus | Jean Djorkaeff | Henri Michel | Bernard Bosquier | Jean-Paul Rostagni | Yves Herbet | Jean-Noël Huck | Georges Lech | Marc Molitor | Michel Mézy | Charly Loubet | Georges Bereta | Louis Floch,,24.5,17.0
+11668,1971-03-17,Spain 2-2 France,International Friendly,Ladislao Kubala,Amancio Amaro Varela,José Angel Iríbar | Juan Sol | Gallego | Tonono Alfonso | Anton Martínez | Quique Costas | Enrique Lora | José Claramunt | Amancio Amaro Varela | Carles Rexach | Antón Arieta-Araunabeña | Quini | José Ignacio Churruca | Pirri,,25.2,11.5
+11681,1971-04-24,Hungary 1-1 France,"UEFA Euro 1972 Qualifying , Group 2",,,,,,
+11749,1971-09-08,Norway 1-3 France,"UEFA Euro 1972 Qualifying , Group 2",,,,,,
+11766,1971-10-09,France 0-2 Hungary,"UEFA Euro 1972 Qualifying , Group 2",,,,,,
+11782,1971-11-10,France 2-1 Bulgaria,"UEFA Euro 1972 Qualifying , Group 2",,,,,,
+11798,1971-12-04,Bulgaria 2-1 France,"UEFA Euro 1972 Qualifying , Group 2",,,,,,
+11810,1972-04-08,Romania 2-0 France,International Friendly,,,,,,
+11857,1972-06-11,C.O.N.C.A.C.A.F. 0-5 France,"Taça Independência (Mini-Copa) 1972 , Group A",,,,,,
+11864,1972-06-15,Africa 0-2 France,"Taça Independência (Mini-Copa) 1972 , Group A",Georges Boulogne,Jean Djorkaeff,Dominique Baratelli | Jean Djorkaeff | Claude Quittet | Marius Trésor | Jean-Pierre Adams | Jean-Paul Rostagni | Georges Lech | Henri Michel | Michel Mézy | Bernard Blanchet | Hervé Revelli | Georges Bereta | Louis Floch,,25.8,17.2
+11869,1972-06-18,Colombia 2-3 France,"Taça Independência (Mini-Copa) 1972 , Group A",,,,,,
+11879,1972-06-25,Argentina 0-0 France,"Taça Independência (Mini-Copa) 1972 , Group A",,,,,,
+11912,1972-09-02,Greece 1-3 France,International Friendly,Billy Bingham,Mimis Papaioannou,Nikos Christidis | Dimitris Dimitriou | Takis Synetopoulos | Apostolos Toskas | Thanasis Angelis | Kostas Eleftherakis | Babis Stavropoulos | Spyros Pomonis | Stavros Sarafis | Antonis Antoniadis | Koulis Apostolidis | Mimis Domazos | Mimis Papaioannou,,25.6,14.1
+11932,1972-10-13,France 1-0 Soviet Union,"1974 FIFA World Cup Qualification , Group 9",Georges Boulogne,Claude Quittet,Georges Carnus | José Broissart | Claude Quittet | Marius Trésor | Jean-Paul Rostagni | Henri Michel | Jean-Pierre Adams | Serge Chiesa | Charly Loubet | Hervé Revelli | Jean-Michel Larqué | Georges Bereta,,25.3,17.8
+11946,1972-11-15,Rep. of Ireland 2-1 France,"1974 FIFA World Cup Qualification , Group 9",,,,,,
+11973,1973-03-03,France 1-2 Portugal,International Friendly,,,,,,
+12006,1973-05-19,France 1-1 Rep. of Ireland,"1974 FIFA World Cup Qualification , Group 9",,,,,,
+12011,1973-05-26,Soviet Union 2-0 France,"1974 FIFA World Cup Qualification , Group 9",,,,,,
+12049,1973-09-08,France 3-1 Greece,International Friendly,,,,,,
+12066,1973-10-13,West Germany 2-1 France,International Friendly,,,,,,
+12087,1973-11-21,France 3-0 Denmark,International Friendly,,,,,,
+12107,1974-03-23,France 1-0 Romania,International Friendly,,,,,,
+12116,1974-04-27,Czechoslovakia 3-3 France,International Friendly,Václav Ježek,Ján Pivarník,Alexander Vencel | Ján Pivarník | Karol Dobiaš | Anton Ondruš | Zdeněk Rygel | Přemysl Bičovský | Milan Čermák | Ladislav Kuna | Antonín Panenka | Bohumil Veselý | Ján Švehlík | Zdeněk Nehoda,,25.1,15.1
+12131,1974-05-18,France 0-1 Argentina,International Friendly,,,,,,
+12194,1974-09-07,Poland 0-2 France,International Friendly,,,,,,
+12206,1974-10-12,Belgium 2-1 France,"UEFA Euro 1976 Qualifying , Group 7",,,,,,
+12223,1974-11-16,France 2-2 East Germany,"UEFA Euro 1976 Qualifying , Group 7",,,,,,
+12246,1975-03-26,France 2-0 Hungary,International Friendly,,,,,,
+12260,1975-04-26,France 0-2 Portugal,International Friendly,Ştefan Kovács,Georges Bereta,René Charrier | Dominique Baratelli | Jean-François Jodar | Bernard Boissier | Jean-Pierre Adams | Marius Trésor | François Bracci | Jean-Noël Huck | Jean Gallice | Henri Michel | Jean-Marc Guillou | Patrick Parizon | Christian Coste | Georges Bereta | Yves Mariot,,25.5,12.2
+12281,1975-05-25,Iceland 0-0 France,"UEFA Euro 1976 Qualifying , Group 7",,,,,,
+12316,1975-09-03,France 3-0 Iceland,"UEFA Euro 1976 Qualifying , Group 7",Ştefan Kovács,Henri Michel,Dominique Baratelli | Raymond Domenech | Jean-Pierre Adams | Marius Trésor | François Bracci | Jean-Noël Huck | Henri Michel | Dominique Rocheteau | Marc Molitor | Marc Berdoll | Albert Emon | Jean-Marc Guillou,,24.8,12.8
+12335,1975-10-12,East Germany 2-1 France,"UEFA Euro 1976 Qualifying , Group 7",,,,,,
+12350,1975-11-15,France 0-0 Belgium,"UEFA Euro 1976 Qualifying , Group 7",,,,,,
+12383,1976-03-27,France 2-2 Czechoslovakia,International Friendly,,,,,,
+12393,1976-04-24,France 2-0 Poland,International Friendly,,,,,,
+12413,1976-05-22,Hungary 1-0 France,International Friendly,,,,,,
+12453,1976-09-01,Denmark 1-1 France,International Friendly,,,,,,
+12473,1976-10-09,Bulgaria 2-2 France,"1978 FIFA World Cup Qualification , Group 5",,,,,,
+12493,1976-11-17,France 2-0 Rep. of Ireland,"1978 FIFA World Cup Qualification , Group 5",,,,,,
+12519,1977-02-23,France 1-0 West Germany,International Friendly,,,,,,
+12537,1977-03-30,Rep. of Ireland 1-0 France,"1978 FIFA World Cup Qualification , Group 5",,,,,,
+12548,1977-04-23,Switzerland 0-4 France,International Friendly,Roger Vonlanthen,Lucio Bizzini,Hans Küng | Pierre-Albert Chapuisat | Jakob Brechbühl | Lucio Bizzini | Serge Trinchero | Umberto Barberis | Arthur Von Wartburg | René Botteron | Rudolf Elsener | Kurt Müller | Peter Risi | Daniel Jeandupeux | Claudio Sulser,,25.6,15.1
+12593,1977-06-26,Argentina 0-0 France,International Friendly,,,,,,
+12596,1977-06-30,Brazil 2-2 France,International Friendly,Michel Hidalgo,Marius Trésor,André Rey | Gérard Janvion | Patrice Rio | Marius Trésor | Maxime Bossis | Omar Sahnoun | Michel Platini | Dominique Bathenay | Zimako | Olivier Rouyer | Bernard Lacombe | Didier Six,,23.9,9.0
+12627,1977-10-08,France 0-0 Soviet Union,International Friendly,,,,,,
+12652,1977-11-16,France 3-1 Bulgaria,"1978 FIFA World Cup Qualification , Group 5",Michel Hidalgo,Marius Trésor,André Rey | Gérard Janvion | Patrice Rio | Maxime Bossis | Marius Trésor | Dominique Bathenay | Dominique Rocheteau | Christian Dalger | Jean-Marc Guillou | Bernard Lacombe | Michel Platini | Didier Six,,25.3,11.5
+12665,1978-02-08,Italy 2-2 France,International Friendly,,,,,,
+12674,1978-03-08,France 2-0 Portugal,International Friendly,,,,,,
+12682,1978-04-01,France 1-0 Brazil,International Friendly,,,,,,
+12707,1978-05-11,France 2-1 Iran,International Friendly,,,,,,
+12715,1978-05-19,France 2-0 Tunisia,International Friendly,,,,,,
+12730,1978-06-02,France 1-2 Italy,"1978 FIFA World Cup Final Tournament , Group 1",,,,,,
+12735,1978-06-06,Argentina 2-1 France,"1978 FIFA World Cup Final Tournament , Group 1",,,,,,
+12744,1978-06-10,France 3-1 Hungary,"1978 FIFA World Cup Final Tournament , Group 1",Michel Hidalgo,Marius Trésor,Dominique Dropsy | François Bracci | Jean Petit | Gérard Janvion | Marc Berdoll | Christian Lopez | Marius Trésor | Olivier Rouyer | Dominique Rocheteau | Didier Six | Dominique Bathenay | Claude Papi | Michel Platini,,25.0,13.8
+12771,1978-09-01,France 2-2 Sweden,"UEFA Euro 1980 Qualifying , Group 5",,,,,,
+12790,1978-10-07,Luxembourg 1-3 France,"UEFA Euro 1980 Qualifying , Group 5",,,,,,
+12805,1978-11-08,France 1-0 Spain,International Friendly,,,,,,
+12838,1979-02-25,France 3-0 Luxembourg,"UEFA Euro 1980 Qualifying , Group 5",,,,,,
+12849,1979-04-04,Czechoslovakia 2-0 France,"UEFA Euro 1980 Qualifying , Group 5",,,,,,
+12862,1979-05-02,United States 0-6 France,International Friendly,,,,,,
+12912,1979-09-05,Sweden 1-3 France,"UEFA Euro 1980 Qualifying , Group 5",Georg Ericson,Ronnie Hellström,Ronnie Hellström | Mikael Rönnberg | Kent Jönsson | Hasse Borg | Ingemar Erlandsson | Olle Nordin | Anders Linderoth | Mats Nordgren | Anders Grönhagen | Jan Svensson | Rutger Backe | Sigvard Johansson,,25.8,17.0
+12933,1979-10-10,France 3-0 United States,International Friendly,,,,,,
+12958,1979-11-17,France 2-1 Czechoslovakia,"UEFA Euro 1980 Qualifying , Group 5",,,,,,
+12980,1960-02-28,Belgium 1-0 France,International Friendly,Constant Vanden Stock,Vic Mees,Armand Seghers | Eddy Wauters | Guy Raskin | Vic Mees | Charles Saeys | Jef Jurion | André Piters | Michel Delire | Léon Ritzen | Frits Vanden Boer | Jean-Marie Letawe,,26.1,10.7
+12983,1960-03-16,France 6-0 Chile,International Friendly,,,,,,
+12985,1960-03-27,Austria 2-4 France,"1960 European Nation`s Cup Qualifying , Quarterfinal",,,,,,
+13027,1960-07-06,France 4-5 Yugoslavia,"1960 UEFA European Nation`s Cup , Semifinal",,,,,,
+13028,1960-07-09,France 0-2 Czechoslovakia,"1960 UEFA European Nation`s Cup , For 3rd place",Alexis Thépot,Robert Jonquet,Jean Taillandier | Bruno Rodzik | André Chorda | Jean-Jacques Marcel | Robert Jonquet | Robert Siatka | François Heutte | Yvon Douis | Maryan Wisniewski | Michel Stievenard | Jean Vincent,,25.5,16.5
+13055,1960-09-25,Finland 1-2 France,"1962 FIFA World Cup Qualification , Group 2",,,,,,
+13057,1960-09-28,Poland 2-2 France,International Friendly,,,,,,
+13062,1960-10-12,Switzerland 6-2 France,International Friendly,,,,,,
+13073,1960-10-30,Sweden 1-0 France,International Friendly,,,,,,
+13089,1960-12-11,France 3-0 Bulgaria,"1962 FIFA World Cup Qualification , Group 2",,,,,,
+13095,1961-03-15,France 1-1 Belgium,International Friendly,,,,,,
+13101,1961-04-02,Spain 2-0 France,International Friendly,,,,,,
+13156,1961-09-28,France 5-1 Finland,"1962 FIFA World Cup Qualification , Group 2",Georges Verriest,Jean-Jacques Marcel,Pierre Bernard | Jean Wendling | Richard Boucher | Lucien Muller | Guillaume Bieganski | André Lerond | Maryan Wisniewski | Jean-Jacques Marcel | Ernie Schultz | Roger Piantoni | Jacques Faivre,,28.3,15.3
+13171,1961-10-18,Belgium 3-0 France,International Friendly,,,,,,
+13188,1961-11-12,Bulgaria 1-0 France,"1962 FIFA World Cup Qualification , Group 2",Georgi Pachedzhiev,Ivan Kolev,Georgi Naydenov | Kiril Rakarov | Ivan Dimitrov | Vasil Metodiev | Dimitar Dimov | Nikola Kovachev | Todor Diev | Hristo Iliev | Dimitr Yakimov | Ivan Kolev | Spiro Debarski,,26.4,26.5
+13201,1961-12-10,France 1-1 Spain,International Friendly,,,,,,
+13205,1961-12-16,Bulgaria 1-0 France,"1962 FIFA World Cup Qualification , Extra match",,,,,,
+13214,1962-04-11,France 1-3 Poland,International Friendly,,,,,,
+13225,1962-05-05,Italy 2-1 France,International Friendly,,,,,,
+13297,1962-10-03,England 1-1 France,"1964 European Nation`s Cup Qualifying , Classification matches",,,,,,
+13307,1962-10-24,West Germany 2-2 France,International Friendly,,,,,,
+13319,1962-11-11,France 2-3 Hungary,International Friendly,,,,,,
+13341,1963-01-09,Spain 0-0 France,International Friendly,,,,,,
+13343,1963-02-27,France 5-2 England,"1964 European Nation`s Cup Qualifying , Classification matches",,,,,,
+13352,1963-04-17,Netherlands 1-0 France,International Friendly,Elek Schwartz,Fons van Wissen,Eddy Pieters Graafland | Guus Haak | Jan Klaassens | Ton Pronk | Piet Ouderland | Fons van Wissen | Rinus Bennaars | Sjaak Swart | Piet Kruiver | Coen Moulijn | Henk Groot,,26.9,19.0
+13357,1963-04-28,France 2-3 Brazil,International Friendly,,,,,,
+13403,1963-09-29,Bulgaria 1-0 France,"1964 European Nation`s Cup Qualifying , Round of 16",,,,,,
+13415,1963-10-26,France 3-1 Bulgaria,"1964 European Nation`s Cup Qualifying , Round of 16",,,,,,
+13430,1963-11-11,France 2-2 Switzerland,International Friendly,,,,,,
+13442,1963-12-25,France 1-2 Belgium,International Friendly,,,,,,
+13458,1964-04-25,France 1-3 Hungary,"1964 European Nation`s Cup Qualifying , Quarterfinal",,,,,,
+13477,1964-05-23,Hungary 2-1 France,"1964 European Nation`s Cup Qualifying , Quarterfinal",,,,,,
+13515,1964-10-04,Luxembourg 0-2 France,"1966 FIFA World Cup Qualification , Group 3",,,,,,
+13542,1964-11-11,France 1-0 Norway,"1966 FIFA World Cup Qualification , Group 3",,,,,,
+13551,1964-12-02,Belgium 3-0 France,International Friendly,,,,,,
+13564,1965-03-24,France 1-2 Austria,International Friendly,Henri Guérin,Pierre Bernard,Pierre Bernard | Marcel Aubour | Jean Djorkaeff | Denis Devaux | Robert Péri | Bernard Bosquier | Jacky Simon | Joseph Bonnel | Marcel Loncle | Georges Lech | Daniel Rodighiero | Gérard Hausser,,24.8,4.8
+13573,1965-04-18,Yugoslavia 1-0 France,"1966 FIFA World Cup Qualification , Group 3",,,,,,
+13604,1965-06-03,France 0-0 Argentina,International Friendly,Henri Guérin,Robert Herbin,Marcel Aubour | Jean Djorkaeff | Robert Herbin | Marcel Artelesa | Louis Cardiet | Yves Herbet | Maryan Synakowski | Jacky Simon | Georges Lech | Daniel Rodighiero | Gérard Hausser,,23.7,6.2
+13628,1965-09-15,Norway 0-1 France,"1966 FIFA World Cup Qualification , Group 3",Ragnar Larsen,Arne Pedersen,Kjell Kaspersen | Roar Johansen | Finn Thorsen | Sveinung Aarnseth | Edgar Stakset | Arne Pedersen | Arild Gulden | Finn Seemann | Harald Berg | Kai Sjøberg | Erik Johansen,,26.7,16.9
+13640,1965-10-09,France 1-0 Yugoslavia,"1966 FIFA World Cup Qualification , Group 3",Henri Guérin,Marcel Artelesa,Marcel Aubour | Louis Cardiet | Bernard Bosquier | Robert Budzynski | André Chorda | Yves Herbet | Joseph Bonnel | Marcel Artelesa | Gérard Hausser | Nestor Combin | Philippe Gondet,,24.1,6.8
+13655,1965-11-06,France 4-1 Luxembourg,"1966 FIFA World Cup Qualification , Group 3",,,,,,
+13682,1966-03-19,France 0-0 Italy,International Friendly,,,,,,
+13689,1966-04-20,France 0-3 Belgium,International Friendly,,,,,,
+13713,1966-06-05,Soviet Union 3-3 France,International Friendly,,,,,,
+13748,1966-07-13,Mexico 1-1 France,"1966 FIFA World Cup Final Tournament , Group 1",Henri Guérin,Marcel Artelesa,Marcel Aubour | Jean Djorkaeff | Robert Budzynski | Marcel Artelesa | Gabriel De Michèle | Bernard Bosquier | Robert Herbin | Joseph Bonnel | Nestor Combin | Philippe Gondet | Gérard Hausser,,25.6,10.4
+13751,1966-07-15,Uruguay 2-1 France,"1966 FIFA World Cup Final Tournament , Group 1",,,,,,
+13761,1966-07-20,England 2-0 France,"1966 FIFA World Cup Final Tournament , Group 1",,,,,,
+13784,1966-09-28,Hungary 4-2 France,International Friendly,Rudolf Illovszky,Sándor Mátrai,Antal Szentmihályi | Benő Káposzta | Sándor Mátrai | Kálmán Mészöly | Kálmán Ihász | Imre Mathesz | István Bánkuti | Flórián Albert | Zoltán Varga | Dezső Molnár | János Farkas | István Korsós,,25.2,22.2
+13795,1966-10-22,France 2-1 Poland,"UEFA Euro 1968 Qualifying , Group 7",,,,,,
+13808,1966-11-11,Belgium 2-1 France,"UEFA Euro 1968 Qualifying , Group 7",Constant Vanden Stock,Jef Jurion,Jean Nicolay | Georges Heylens | Pierre Hanon | Jean Plaskie | Yves Baré | Wilfried Van Moer | Jef Jurion | Johnny Thio | Raoul Lambert | Paul Van Himst | Wilfried Puis,,25.0,25.8
+13817,1966-11-26,Luxembourg 0-3 France,"UEFA Euro 1968 Qualifying , Group 7",,,,,,
+13833,1967-03-22,France 1-2 Romania,International Friendly,,,,,,
+13865,1967-06-03,France 2-4 Soviet Union,International Friendly,,,,,,
+13889,1967-09-17,Poland 1-4 France,"UEFA Euro 1968 Qualifying , Group 7",,,,,,
+13893,1967-09-27,West Germany 5-1 France,International Friendly,,,,,,
+13908,1967-10-28,France 1-1 Belgium,"UEFA Euro 1968 Qualifying , Group 7",Louis Dugauguez,Robert Herbin,Marcel Aubour | Jean Djorkaeff | Claude Quittet | Bernard Bosquier | Jean Baeza | Yves Herbet | Henri Michel | Robert Herbin | Fleury Di Nallo | Hervé Revelli | Charly Loubet,,24.3,9.5
+13931,1967-12-23,France 3-1 Luxembourg,"UEFA Euro 1968 Qualifying , Group 7",,,,,,
+13954,1968-04-06,France 1-1 Yugoslavia,"UEFA Euro 1968 Qualifying , Quarterfinal",,,,,,
+13961,1968-04-24,Yugoslavia 5-1 France,"UEFA Euro 1968 Qualifying , Quarterfinal",,,,,,
+14003,1968-09-25,France 1-1 West Germany,International Friendly,,,,,,
+14013,1968-10-17,France 1-3 Spain,International Friendly,,,,,,
+14024,1968-11-06,France 0-1 Norway,"1970 FIFA World Cup Qualification , Group 5",Louis Dugauguez,Bernard Bosquier,Georges Carnus | Roger Lemerre | Claude Quittet | Bernard Bosquier | Jean Djorkaeff | Gilbert Gress | Charly Loubet | Robert Szczepaniak | André Betta | Bernard Blanchet | André Guy | Georges Bereta | Henri Michel,,25.2,8.2
+14057,1969-03-12,England 5-0 France,International Friendly,,,,,,
+14079,1969-04-30,France 1-0 Romania,International Friendly,,,,,,
+14132,1969-09-10,Norway 1-3 France,"1970 FIFA World Cup Qualification , Group 5",Wilhelm Kment,Trygve Bornø,Kjell Kaspersen | Per Haftorsen | Nils Arne Eggen | Finn Thorsen | Frank Olafsen | Sigbjørn Slinning | Trygve Bornø | Finn Seemann | Ola Dybwad-Olsen | Harald Berg | Harry Hestad | Odd Iversen | Roald Jensen,,25.4,19.1
+14154,1969-10-15,Sweden 2-0 France,"1970 FIFA World Cup Qualification , Group 5",,,,,,
+14161,1969-11-01,France 3-0 Sweden,"1970 FIFA World Cup Qualification , Group 5",,,,,,
+14184,1951-02-06,France 2-1 Yugoslavia,International Friendly,Paul Nicolas,Roger Marche,Julien Darui | Guy Huguet | Roger Marche | Antoine Cuissard | Robert Jonquet | Henri Arnaudeau | André Strappe | Roger Vandooren | Édouard Kargu | Pierre Flamion | André Doye,,26.5,10.2
+14195,1951-05-12,Northern Ireland 2-2 France,International Friendly,,,,,,
+14199,1951-05-16,Scotland 1-0 France,International Friendly,,,,,,
+14207,1951-06-03,Italy 4-1 France,International Friendly,,,,,,
+14226,1951-10-03,England 2-2 France,International Friendly,,,,,,
+14230,1951-10-14,Switzerland 1-2 France,International Friendly,,,,,,
+14238,1951-11-01,France 2-2 Austria,International Friendly,,,,,,
+14257,1952-03-26,France 0-1 Sweden,International Friendly,,,,,,
+14261,1952-04-20,France 3-0 Portugal,International Friendly,,,,,,
+14271,1952-05-22,Belgium 1-2 France,International Friendly,,,,,,
+14326,1952-10-05,France 3-1 West Germany,International Friendly,,,,,,
+14331,1952-10-19,Austria 1-2 France,International Friendly,,,,,,
+14339,1952-11-11,France 3-1 Northern Ireland,International Friendly,,,,,,
+14342,1952-11-16,Rep. of Ireland 1-1 France,International Friendly,,,,,,
+14351,1952-12-25,France 0-1 Belgium,International Friendly,,,,,,
+14371,1953-05-14,France 6-1 Wales,International Friendly,,,,,,
+14383,1953-06-11,Sweden 1-0 France,International Friendly,,,,,,
+14402,1953-09-20,Luxembourg 1-6 France,"1954 FIFA World Cup Qualification , Group 4",,,,,,
+14411,1953-10-04,Rep. of Ireland 3-5 France,"1954 FIFA World Cup Qualification , Group 4",,,,,,
+14420,1953-10-18,Yugoslavia 3-1 France,International Friendly,Milorad Arsenijević,Zlatko Čajkovski,Vladimir Beara | Branko Stanković | Tomislav Crnković | Zlatko Čajkovski | Ljuba Spajić | Vujadin Boškov | Zdravko Rajkov | Todor Veselinović | Miloš Milutinović | Dionizije Dvornić | Bernard Vukas | Branko Zebec,,25.2,18.0
+14432,1953-11-11,France 2-4 Switzerland,International Friendly,Paul Nicolas,Roger Marche,René Vignal | François Remetter | Lazare Gianessi | Robert Jonquet | Roger Marche | Armand Penverne | Jean-Jacques Marcel | Joseph Ujlaki | Édouard Kargu | Raymond Kopa | Pierre Flamion | Edmond Haan,,26.3,13.0
+14440,1953-11-25,France 1-0 Rep. of Ireland,"1954 FIFA World Cup Qualification , Group 4",Paul Nicolas,Roger Marche,François Remetter | Ahmed Mihoubi | Lazare Gianessi | Roger Marche | Antoine Cuissard | Jean-Jacques Marcel | André Strappe | Roger Piantoni | Joseph Ujlaki | Abdesselem Ben Mohammed | Léon Deladerrière,,25.9,11.5
+14446,1953-12-17,France 8-0 Luxembourg,"1954 FIFA World Cup Qualification , Group 4",,,,,,
+14465,1954-04-11,France 1-3 Italy,International Friendly,,,,,,
+14480,1954-05-30,Belgium 3-3 France,International Friendly,Doug Livingstone,Jef Mermans,Pol Gernaey | Marcel Dries | Fons Van Brandt | Constant Huysmans | Louis Carré | Vic Mees | Jan Van Steen | Pol Anoul | Rik Coppens | Marcel De Corte | Jef Mermans,,26.6,21.5
+14488,1954-06-16,France 0-1 Yugoslavia,"1954 FIFA World Cup Final Tournament , Group 1",Gaston Barreau,Robert Jonquet,François Remetter | Lazare Gianessi | Robert Jonquet | Raymond Kaelbel | Armand Penverne | Jean-Jacques Marcel | Léon Glovacki | René Dereuddre | Raymond Kopa | André Strappe | Jean Vincent,,24.9,10.2
+14497,1954-06-19,Mexico 2-3 France,"1954 FIFA World Cup Final Tournament , Group 1",,,,,,
+14534,1954-10-16,West Germany 1-3 France,International Friendly,,,,,,
+14546,1954-11-11,France 2-2 Belgium,International Friendly,,,,,,
+14562,1955-03-17,Spain 1-2 France,International Friendly,,,,,,
+14566,1955-04-03,France 2-0 Sweden,International Friendly,,,,,,
+14579,1955-05-15,France 1-0 England,International Friendly,,,,,,
+14628,1955-10-09,Switzerland 1-2 France,International Friendly,Jacques Spagnoli,Robert Ballaman,Antonio Permunian | Gilbert Dutoit | Giovanni Schmidhauser | Willy Kernen | Marcel Vonlanden | Peter Rösch | Charles Antenen | Eugen Meier | Roger Vonlanthen | Robert Ballaman | Marcel Mauron,,26.0,14.3
+14635,1955-10-23,Soviet Union 2-2 France,International Friendly,,,,,,
+14641,1955-11-11,France 1-1 Yugoslavia,International Friendly,,,,,,
+14657,1955-12-25,Belgium 2-1 France,International Friendly,,,,,,
+14660,1956-02-15,Italy 2-0 France,International Friendly,Alfredo Foni,Giampiero Boniperti,Giovanni Viola | Ardico Magnini | Sergio Cervato | Giuseppe Chiappella | Francesco Rosetta | Armando Segato | Giampiero Boniperti | Guido Gratton | Giuseppe Virgili | Miguel Montuori | Riccardo Carapellese,,27.0,9.5
+14665,1956-03-25,France 3-1 Austria,International Friendly,,,,,,
+14734,1956-10-07,France 1-2 Hungary,International Friendly,,,,,,
+14741,1956-10-21,France 2-1 Soviet Union,International Friendly,,,,,,
+14746,1956-11-11,France 6-3 Belgium,"1958 FIFA World Cup Qualification , Group 2",,,,,,
+14775,1957-03-24,Portugal 0-1 France,International Friendly,,,,,,
+14847,1957-10-06,Hungary 2-0 France,International Friendly,,,,,,
+14855,1957-10-27,Belgium 0-0 France,"1958 FIFA World Cup Qualification , Group 2",,,,,,
+14870,1957-11-27,England 4-0 France,International Friendly,,,,,,
+14877,1957-12-25,France 2-2 Bulgaria,International Friendly,,,,,,
+14883,1958-03-13,France 2-2 Spain,International Friendly,,,,,,
+14890,1958-04-16,France 0-0 Switzerland,International Friendly,,,,,,
+14917,1958-06-08,Paraguay 3-7 France,"1958 FIFA World Cup Final Tournament , Group 2",,,,,,
+14922,1958-06-11,France 2-3 Yugoslavia,"1958 FIFA World Cup Final Tournament , Group 2",,,,,,
+14933,1958-06-15,France 2-1 Scotland,"1958 FIFA World Cup Final Tournament , Group 2",,,,,,
+14943,1958-06-19,France 4-0 Northern Ireland,"1958 FIFA World Cup Final Tournament , Quarterfinal",,,,,,
+14946,1958-06-24,Brazil 5-2 France,"1958 FIFA World Cup Final Tournament , Semifinal",,,,,,
+14947,1958-06-28,France 6-3 West Germany,"1958 FIFA World Cup Final Tournament , For 3rd place",,,,,,
+14966,1958-10-01,France 7-1 Greece,"1960 European Nation`s Cup Qualifying , Round of 16",,,,,,
+14969,1958-10-05,Austria 1-2 France,International Friendly,,,,,,
+14980,1958-10-26,France 2-2 West Germany,International Friendly,Paul Nicolas,Armand Penverne,Dominique Colonna | Claude Abbes | Raymond Kaelbel | Maurice Lafont | André Lerond | Armand Penverne | Jean-Jacques Marcel | Léon Deladerrière | Yvon Douis | Just Fontaine | Roger Piantoni | Thadée Cisowski | Jean Vincent,,28.2,17.7
+14986,1958-11-09,France 2-2 Italy,International Friendly,,,,,,
+14992,1958-12-03,Greece 1-1 France,"1960 European Nation`s Cup Qualifying , Round of 16",Antonis Migiakis,Kostas Linoxilakis,Savvas Theodoridis | Takis Papoulidis | Kostas Linoxilakis | Sotiris Angelopoulos | Kostas Polihroniou | Giannis Nembidis | Giorgos Sideris | Andreas Papaemmanouil | Elias Yfantis | Kostas Nestoridis | Stelios Psychos,,23.0,6.8
+15000,1959-03-01,France 2-2 Belgium,International Friendly,Paul Nicolas,Roger Marche,Dominique Colonna | Raymond Kaelbel | Roger Marche | Jean-Jacques Marcel | Robert Jonquet | André Lerond | Joseph Tellechéa | Maryan Wisniewski | Roland Guillas | Henri Skiba | Édouard Stako | Jean Vincent,,28.2,21.4
+15059,1959-10-11,Bulgaria 1-0 France,International Friendly,,,,,,
+15079,1959-11-11,France 5-3 Portugal,International Friendly,,,,,,
+15089,1959-12-13,France 5-2 Austria,"1960 European Nation`s Cup Qualifying , Quarterfinal",,,,,,
+15090,1959-12-17,France 4-3 Spain,International Friendly,,,,,,
+15328,2017-11-14,Germany 2-2 France,International Friendly,Joachim Löw,Sami Khedira,Kevin Trapp | Mats Hummels | Antonio Rüdiger | Marvin Plattenhardt | Niklas Süle | Mesut Özil | Sami Khedira | Sebastian Rudy | Toni Kroos | İlkay Gündoğan | Mario Götze | Emre Can | Lars Stindl | Julian Draxler | Timo Werner | Sandro Wagner,,26.1,33.4
+15336,2017-11-10,France 2-0 Wales,International Friendly,Didier Deschamps,Blaise Matuidi,Steve Mandanda | Layvin Kurzawa | Samuel Umtiti | Laurent Koscielny | Christophe Jallet | Benjamin Pavard | Kingsley Coman | Anthony Martial | Blaise Matuidi | Corentin Tolisso | Steven N'Zonzi | Kylian Mbappé | Florian Thauvin | Antoine Griezmann | Nabil Fekir | Olivier Giroud | Alexandre Lacazette,,25.8,21.4
+15377,2018-06-16,Australia 1-2 France,"2018 FIFA World Cup Final Tournament , Group C",,,,,,
+15379,2018-06-21,Peru 0-1 France,"2018 FIFA World Cup Final Tournament , Group C",,,,,,
+15381,2018-06-26,Denmark 0-0 France,"2018 FIFA World Cup Final Tournament , Group C",,,,,,
+15408,2018-06-09,France 1-1 United States,International Friendly,Didier Deschamps,Hugo Lloris,Hugo Lloris | Djibril Sidibé | Benjamin Pavard | Raphaël Varane | Benjamin Mendy | Lucas Hernández | Samuel Umtiti | Blaise Matuidi | Corentin Tolisso | Paul Pogba | N'Golo Kanté | Olivier Giroud | Ousmane Dembélé | Antoine Griezmann | Nabil Fekir | Kylian Mbappé | Thomas Lemar,,24.8,31.0
+15409,2018-06-01,France 3-1 Italy,International Friendly,,,,,,
+15410,2018-03-27,Russia 1-3 France,International Friendly,,,,,,
+15411,2018-03-23,France 2-3 Colombia,International Friendly,,,,,,
+15414,2018-05-28,France 2-0 Rep. of Ireland,International Friendly,,,,,,
+15497,2018-09-06,Germany 0-0 France,"2018-19 UEFA Nations League , Group A1",,,,,,
+15514,2018-09-09,France 2-1 Netherlands,"2018-19 UEFA Nations League , Group A1",,,,,,
+15562,2018-10-16,France 2-1 Germany,"2018-19 UEFA Nations League , Group A1",,,,,,
+15576,2018-11-16,Netherlands 2-0 France,"2018-19 UEFA Nations League , Group A1",Ronald Koeman,Virgil van Dijk,Jasper Cillessen | Daley Blind | Virgil van Dijk | Denzel Dumfries | Matthijs de Ligt | Ryan Babel | Nathan Aké | Georginio Wijnaldum | Tonny Vilhena | Marten de Roon | Frenkie de Jong | Memphis Depay | Steven Bergwijn | Quincy Promes,,24.9,25.8
+15706,2018-10-11,France 2-2 Iceland,International Friendly,,,,,,
+15731,2018-06-30,Argentina 3-4 France,"2018 FIFA World Cup Final Tournament , Round of 16",,,,,,
+15737,2018-07-06,Uruguay 0-2 France,"2018 FIFA World Cup Final Tournament , Quarterfinal",,,,,,
+15746,2018-07-10,Belgium 0-1 France,"2018 FIFA World Cup Final Tournament , Semifinal",,,,,,
+15752,2018-07-15,Croatia 2-4 France,"2018 FIFA World Cup Final Tournament , Final",Zlatko Dalić,Luka Modrić,Danijel Subašić | Domagoj Vida | Ivan Strinić | Marko Pjaca | Dejan Lovren | Šime Vrsaljko | Luka Modrić | Ivan Rakitić | Ivan Perišić | Marcelo Brozović | Mario Mandžukić | Ante Rebić | Andrej Kramarić,,28.4,56.8
+15944,2018-11-20,France 1-0 Uruguay,International Friendly,Didier Deschamps,Hugo Lloris,Hugo Lloris | Mamadou Sakho | Presnel Kimpembe | Adil Rami | Ferland Mendy | Benjamin Pavard | Blaise Matuidi | Steven N'Zonzi | N'Golo Kanté | Tanguy Ndombele | Nabil Fekir | Antoine Griezmann | Moussa Sissoko | Kylian Mbappé | Florian Thauvin | Olivier Giroud | Alassane Pléa,,26.4,35.0
+15958,2019-03-22,Moldova 1-4 France,"UEFA Euro 2020 Qualifying , Group H",,,,,,
+15983,2019-03-25,France 4-0 Iceland,"UEFA Euro 2020 Qualifying , Group H",,,,,,
+16011,2019-06-08,Turkey 2-0 France,"UEFA Euro 2020 Qualifying , Group H",,,,,,
+16034,2019-06-11,Andorra 0-4 France,"UEFA Euro 2020 Qualifying , Group H",,,,,,
+16066,2019-09-07,France 4-1 Albania,"UEFA Euro 2020 Qualifying , Group H",,,,,,
+16090,2019-09-10,France 3-0 Andorra,"UEFA Euro 2020 Qualifying , Group H",,,,,,
+16107,2019-10-11,Iceland 0-1 France,"UEFA Euro 2020 Qualifying , Group H",,,,,,
+16131,2019-10-14,France 1-1 Turkey,"UEFA Euro 2020 Qualifying , Group H",,,,,,
+16148,2019-11-14,France 2-1 Moldova,"UEFA Euro 2020 Qualifying , Group H",Didier Deschamps,Raphaël Varane,Steve Mandanda | Lucas Digne | Raphaël Varane | Clément Lenglet | Benjamin Pavard | N'Golo Kanté | Corentin Tolisso | Olivier Giroud | Antoine Griezmann | Kingsley Coman | Thomas Lemar | Kylian Mbappé,,26.2,38.8
+16172,2019-11-17,Albania 0-2 France,"UEFA Euro 2020 Qualifying , Group H",Edoardo Reja,Elseid Hysaj,Etrit Berisha | Ermir Lenjani | Odise Roshi | Freddie Veseli | Elseid Hysaj | Lorenc Trashi | Berat Gjimshiti | Kastriot Dermaku | Klaus Gjasula | Kristi Qose | Ledian Memushaj | Keidi Bare | Bekim Balaj | Rey Manaj,,26.9,26.5
+16226,2019-06-02,France 2-0 Bolivia,International Friendly,,,,,,
+16794,2021-06-15,France 1-0 Germany,"2020 UEFA European Championship , Group F",,,,,,
+16795,2021-06-19,Hungary 1-1 France,"2020 UEFA European Championship , Group F",,,,,,
+16797,2021-06-23,Portugal 2-2 France,"2020 UEFA European Championship , Group F",,,,,,
+16800,2020-11-11,France 0-2 Finland,International Friendly,Didier Deschamps,Steve Mandanda,Steve Mandanda | Lucas Digne | Kurt Zouma | Clément Lenglet | Raphaël Varane | Léo Dubois | Ruben Aguilar | Moussa Sissoko | Steven N'Zonzi | Paul Pogba | N'Golo Kanté | Olivier Giroud | Anthony Martial | Wissam Ben Yedder | Antoine Griezmann | Marcus Thuram,,28.2,36.4
+16818,2021-10-07,Belgium 2-3 France,"2020-21 UEFA Nations League , Semifinal",,,,,,
+16824,2020-10-07,France 7-1 Ukraine,International Friendly,Didier Deschamps,Olivier Giroud,Steve Mandanda | Mike Maignan | Lucas Digne | Clément Lenglet | Benjamin Pavard | Dayot Upamecano | Raphaël Varane | Steven N'Zonzi | Corentin Tolisso | Houssem Aouar | Antoine Griezmann | Eduardo Camavinga | Paul Pogba | Olivier Giroud | Wissam Ben Yedder | Anthony Martial | Kylian Mbappé,,26.2,31.3
+16966,2020-09-05,Sweden 0-1 France,"2020-21 UEFA Nations League , Group A3",,,,,,
+16995,2020-09-08,France 4-2 Croatia,"2020-21 UEFA Nations League , Group A3",,,,,,
+17012,2020-10-11,France 0-0 Portugal,"2020-21 UEFA Nations League , Group A3",Didier Deschamps,Hugo Lloris,Hugo Lloris | Raphaël Varane | Presnel Kimpembe | Lucas Hernández | Benjamin Pavard | Paul Pogba | N'Golo Kanté | Adrien Rabiot | Olivier Giroud | Anthony Martial | Antoine Griezmann | Kylian Mbappé | Kingsley Coman,,26.6,48.4
+17037,2020-10-14,Croatia 1-2 France,"2020-21 UEFA Nations League , Group A3",,,,,,
+17054,2020-11-14,Portugal 0-1 France,"2020-21 UEFA Nations League , Group A3",,,,,,
+17080,2020-11-17,France 4-2 Sweden,"2020-21 UEFA Nations League , Group A3",Didier Deschamps,Hugo Lloris,Hugo Lloris | Presnel Kimpembe | Raphaël Varane | Kurt Zouma | Lucas Hernández | Lucas Digne | Benjamin Pavard | Moussa Sissoko | Paul Pogba | Adrien Rabiot | Steven N'Zonzi | Olivier Giroud | Kingsley Coman | Marcus Thuram | Kylian Mbappé | Antoine Griezmann,,26.9,45.6
+17169,2021-11-13,France 8-0 Kazakhstan,"2022 FIFA World Cup Qualification , Group D",,,,,,
+17179,2021-03-24,France 1-1 Ukraine,"2022 FIFA World Cup Qualification , Group D",,,,,,
+17180,2021-09-04,Ukraine 1-1 France,"2022 FIFA World Cup Qualification , Group D",Oleksandr Petrakov,Andrii Pyatov,Andrii Pyatov | Serhii Kryvtsov | Mykola Matviyenko | Oleksandr Tymchyk | Vitalii Mykolenko | Illya Zabarnyi | Taras Stepanenko | Andrii Yarmolenko | Oleksandr Zubkov | Viktor Tsyhankov | Ruslan Malinovskyi | Roman Yaremchuk | Danylo Sikan | Mykola Shaparenko | Serhii Sydorchuk,,26.2,37.2
+17181,2021-09-07,France 2-0 Finland,"2022 FIFA World Cup Qualification , Group D",,,,,,
+17182,2021-11-16,Finland 0-2 France,"2022 FIFA World Cup Qualification , Group D",,,,,,
+17183,2021-09-01,France 1-1 Bosnia & Herzegovina,"2022 FIFA World Cup Qualification , Group D",,,,,,
+17184,2021-03-31,Bosnia & Herzegovina 0-1 France,"2022 FIFA World Cup Qualification , Group D",Ivaylo Petev,Edin Džeko,Ibrahim Šehić | Sead Kolašinac | Siniša Saničanin | Darko Todorović | Miroslav Stevanović | Anel Ahmedhodžić | Miralem Pjanić | Gojko Cimirot | Amer Gojak | Amir Hadžiahmetović | Dennis Hadžikadunić | Edin Džeko | Rade Krunić | Smail Prevljak,,26.7,30.2
+17185,2021-03-28,Kazakhstan 0-2 France,"2022 FIFA World Cup Qualification , Group D",,,,,,
+17432,2021-06-08,France 3-0 Bulgaria,International Friendly,Didier Deschamps,Hugo Lloris,Hugo Lloris | Raphaël Varane | Presnel Kimpembe | Lucas Hernández | Lucas Digne | Benjamin Pavard | Corentin Tolisso | Moussa Sissoko | N'Golo Kanté | Thomas Lemar | Paul Pogba | Karim Benzema | Olivier Giroud | Antoine Griezmann | Ousmane Dembélé | Kylian Mbappé | Wissam Ben Yedder,,28.1,54.5
+17433,2021-06-02,France 3-0 Wales,International Friendly,,,,,,

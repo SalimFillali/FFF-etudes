@@ -1,0 +1,185 @@
+MESURES DAX — Équipe de France (1904-2025)
+============================================
+
+COMMENT LES UTILISER :
+Dans Power BI Desktop : Modélisation > Nouvelle mesure, coller chaque formule (nom + définition)
+sur la table "Matchs". Les organiser dans un dossier d'affichage "Mesures" (clic droit sur la mesure
+> Dossier d'affichage) pour garder le volet Champs propre.
+
+-----------------------------------------------------------------------------------------------------
+1. VOLUME ET RÉSULTATS BRUTS
+-----------------------------------------------------------------------------------------------------
+
+Nb Matchs =
+COUNTROWS(Matchs)
+
+Nb Victoires =
+CALCULATE(COUNTROWS(Matchs), Matchs[outcome] = "win")
+
+Nb Nuls =
+CALCULATE(COUNTROWS(Matchs), Matchs[outcome] = "draw")
+
+Nb Défaites =
+CALCULATE(COUNTROWS(Matchs), Matchs[outcome] = "loss")
+
+Taux de victoire % =
+DIVIDE([Nb Victoires], [Nb Matchs])
+
+Taux de nul % =
+DIVIDE([Nb Nuls], [Nb Matchs])
+
+Taux de défaite % =
+DIVIDE([Nb Défaites], [Nb Matchs])
+
+-----------------------------------------------------------------------------------------------------
+2. BUTS ET POINTS
+-----------------------------------------------------------------------------------------------------
+
+Buts marqués =
+SUM(Matchs[score_france])
+
+Buts concédés =
+SUM(Matchs[score_adversaire])
+
+Différentiel de buts =
+[Buts marqués] - [Buts concédés]
+
+Moyenne de buts marqués par match =
+DIVIDE([Buts marqués], [Nb Matchs])
+
+Points (système 3-1-0) =
+SUM(Matchs[points_fr])
+
+Moyenne de points par match =
+DIVIDE([Points (système 3-1-0)], [Nb Matchs])
+
+-----------------------------------------------------------------------------------------------------
+3. ANALYSES COMPARATIVES (à utiliser avec les visuels Lieu / Compétition / Décennie)
+-----------------------------------------------------------------------------------------------------
+
+Taux de victoire Domicile % =
+CALCULATE([Taux de victoire %], Matchs[lieu] = "Domicile")
+
+Taux de victoire Extérieur % =
+CALCULATE([Taux de victoire %], Matchs[lieu] = "Exterieur")
+
+Écart Domicile - Extérieur (pts) =
+([Taux de victoire Domicile %] - [Taux de victoire Extérieur %]) * 100
+
+Taux de victoire Match officiel % =
+CALCULATE([Taux de victoire %], Matchs[match_officiel] = "Oui")
+
+Taux de victoire Match amical % =
+CALCULATE([Taux de victoire %], Matchs[match_officiel] = "Non")
+
+Écart Officiel - Amical (pts) =
+([Taux de victoire Match officiel %] - [Taux de victoire Match amical %]) * 100
+
+-----------------------------------------------------------------------------------------------------
+4. TENDANCE ET FORME RÉCENTE
+-----------------------------------------------------------------------------------------------------
+
+-- Nécessite une colonne calculée [date] de type Date et un tri stable (ex. par match_id ou date).
+
+Forme glissante (10 derniers matchs) =
+VAR DerniersMatchs =
+    TOPN(10, ALL(Matchs), Matchs[date], DESC)
+RETURN
+    DIVIDE(
+        CALCULATE(COUNTROWS(Matchs), DerniersMatchs, Matchs[outcome] = "win"),
+        CALCULATE(COUNTROWS(Matchs), DerniersMatchs)
+    )
+
+Taux de victoire cumulé (depuis le début) =
+VAR DateCourante = MAX(Matchs[date])
+RETURN
+    CALCULATE([Taux de victoire %], FILTER(ALL(Matchs), Matchs[date] <= DateCourante))
+
+Évolution vs décennie précédente (pts) =
+VAR DecennieCourante = SELECTEDVALUE(Matchs[decennie])
+VAR TauxCourant = [Taux de victoire %]
+VAR DecenniePrecValeur =
+    VALUE(LEFT(DecennieCourante, LEN(DecennieCourante) - 1)) - 10
+VAR TauxPrecedent =
+    CALCULATE([Taux de victoire %], ALL(Matchs), Matchs[decennie] = DecenniePrecValeur & "s")
+RETURN
+    IF(NOT ISBLANK(TauxPrecedent), (TauxCourant - TauxPrecedent) * 100)
+
+-----------------------------------------------------------------------------------------------------
+5. ADVERSAIRES (pour la page "Performance par adversaire")
+-----------------------------------------------------------------------------------------------------
+
+Nb Confrontations =
+COUNTROWS(Matchs)
+-- (placée dans une visualisation filtrée par Matchs[adversaire])
+
+Taux de victoire vs cet adversaire % =
+[Taux de victoire %]
+-- (même mesure que #1.6, le contexte de filtre fait le travail dans la matrice/le scatter)
+
+Rang adversaire (par taux de victoire, min. 5 matchs) =
+VAR TauxAdv = [Taux de victoire %]
+VAR NbAdv = [Nb Matchs]
+RETURN
+    IF(
+        NbAdv >= 5,
+        RANKX(
+            FILTER(
+                ALL(Matchs[adversaire]),
+                CALCULATE([Nb Matchs], ALL(Matchs[lieu]), ALL(Matchs[competition_norm])) >= 5
+            ),
+            CALCULATE([Taux de victoire %]), , DESC
+        )
+    )
+
+-----------------------------------------------------------------------------------------------------
+6. COMPOSITIONS (à utiliser avec le filtre Matchs[a_compo] = "Oui" — seuls ~15% des matchs ont
+   cette donnée, à indiquer en sous-titre sur les visuels concernés)
+-----------------------------------------------------------------------------------------------------
+
+Âge moyen de la compo =
+AVERAGE(Matchs[age_moyen_compo])
+
+Caps moyens de la compo =
+AVERAGE(Matchs[caps_moyen_compo])
+
+Nb Matchs avec données de compo =
+CALCULATE(COUNTROWS(Matchs), Matchs[a_compo] = "Oui")
+
+Couverture des données de compo % =
+DIVIDE([Nb Matchs avec données de compo], [Nb Matchs])
+
+-----------------------------------------------------------------------------------------------------
+7. MODÈLE PRÉDICTIF (page "Simulateur" — à relier à la table Predictions importée depuis
+   predictions.json, ou à un paramètre "Quoi si")
+-----------------------------------------------------------------------------------------------------
+
+-- En supposant une table Predictions avec les colonnes : adversaire, competition, lieu,
+-- proba_victoire, proba_nul, proba_defaite (issues de model.predict_proba dans predict_match.py)
+
+Probabilité de victoire (sélection) =
+SELECTEDVALUE(Predictions[proba_victoire])
+
+Probabilité de nul (sélection) =
+SELECTEDVALUE(Predictions[proba_nul])
+
+Probabilité de défaite (sélection) =
+SELECTEDVALUE(Predictions[proba_defaite])
+
+Précision du modèle (matchs réels vs prédits) =
+-- À calculer hors Power BI (accuracy_score dans predict_match.py = ~valeur affichée à l'entraînement)
+-- puis intégrer comme une carte KPI statique ou recalculée à chaque ré-entraînement.
+DIVIDE(
+    CALCULATE(COUNTROWS(Predictions), Predictions[classe_predite] = Predictions[outcome_reel]),
+    COUNTROWS(Predictions)
+)
+
+-----------------------------------------------------------------------------------------------------
+NOTE MÉTHODOLOGIQUE
+-----------------------------------------------------------------------------------------------------
+- Les mesures de rang/forme glissante utilisent TOPN/ALL : à tester en performance si le volume de
+  données augmente fortement (ici 902 lignes, donc aucun souci de performance attendu).
+- "Rang adversaire" exclut volontairement les adversaires avec moins de 5 confrontations pour éviter
+  les taux de victoire de 100%/0% non significatifs sur un seul match (biais d'échantillon).
+- Toujours afficher Nb Matchs en infobulle à côté de tout taux de victoire / défaite, pour que le
+  lecteur juge lui-même la fiabilité statistique du chiffre.
